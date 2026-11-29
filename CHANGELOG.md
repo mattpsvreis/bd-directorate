@@ -16,3 +16,4 @@ Versions follow `major.minor.patch`.
 - License set to All Rights Reserved. The statement and third-party notices are in `LICENSE`.
 - `storyline-assort.md` started as the branching record. It has no quests yet.
 - Trader portrait placed at `res/traders/janus.png` for the distributed mod folder. The server does not register it yet.
+- Mod GUID set to `com.dark.bd.directorate`. Install folders are `SPT_Runtime/user/mods/BD-Directorate` and, for a future client plugin, `BepInEx/plugins/BD-Directorate`.

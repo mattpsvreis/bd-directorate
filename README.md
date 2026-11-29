@@ -1,6 +1,17 @@
 # Black Division: Directorate
 
-Working title for a standalone SPT narrative mod. The campaign is not implemented. Read `docs/00-status.md` before adding story or quests.
+Standalone SPT narrative mod. The campaign is not implemented. Read `docs/00-status.md` before adding story or quests.
+
+## Identity
+
+| | |
+|---|---|
+| Display name | Black Division: Directorate |
+| GUID | `com.dark.bd.directorate` |
+| Server mod | `SPT_Runtime/user/mods/BD-Directorate` |
+| Client plugin | `BepInEx/plugins/BD-Directorate` |
+
+Both paths are relative to the SPT install root, the folder that contains `SPT_Runtime` and `BepInEx`. There is no client plugin in this repository yet. When one is added, it uses the same GUID and the `BD-Directorate` plugin folder. The assembly and C# namespace stay `BlackDivision.Directorate`.
 
 Design target: SPT 4.1.6. The skeleton compiles against the SPT 4.1.0 NuGet packages so the assembly is not locked to one machine's server DLLs, and the metadata range is `~4.1.0`. A load test on 4.1.6 is still open research.
 

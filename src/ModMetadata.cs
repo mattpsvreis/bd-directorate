@@ -6,7 +6,7 @@ namespace BlackDivision.Directorate;
 
 public record ModMetadata : IModMetadata
 {
-    public string ModGuid { get; init; } = "com.bd.directorate";
+    public string ModGuid { get; init; } = "com.dark.bd.directorate";
     public string Name { get; init; } = "Black Division: Directorate";
     public string Author { get; init; } = "unpublished";
     public List<string>? Contributors { get; init; }
