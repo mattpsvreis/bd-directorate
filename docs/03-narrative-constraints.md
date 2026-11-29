@@ -1,0 +1,33 @@
+# Narrative constraints
+
+These are authoring rules for later specs. They do not approve any plot point. Status: Proposed as working constraints, taken from the preliminary draft. Change them in the approval register before breaking them.
+
+## Boundaries
+
+- Canonical Tarkov, third-party mod lore, and original proposals stay labeled. Do not write a third-party character's motive as if it were canon or as if that author had agreed.
+- Do not claim Black Division has collapsed, or that every operative is loyal.
+- Janus, if that callsign remains, is not written as a cartoon villain. Trading supports the story. His loyalty stays unresolved until an approved ending says otherwise.
+- Knowledge and allegiance are separate. Learning a fact does not lock a faction.
+- The player can cooperate with more than one party early. A later approved commitment may close a branch. The stakes of a choice should be understandable without listing every later consequence.
+
+## Vanilla story
+
+- Do not edit vanilla quests or endings, and do not edit the story pack's quests to force a Directorate outcome.
+- Ending C, if approved, follows TerraGroup's outcome in the story the player actually has. That needs one mapping per relevant ending, not one universal sentence. Those endings are not mapped yet.
+- Custom endings resolve Directorate only. They do not replace the vanilla ending.
+- If the player never starts the campaign, skips evidence, removes an optional mod, or finishes the story first, later specs must say what happens. Those cases are open.
+
+## Endings
+
+- A, B, and C must be reachable in the standalone mod if the player meets their approved conditions.
+- D, integration into ISB, is optional and unapproved. Do not describe it as a required ending. It needs earned conditions and, ideally, contact with ISB's author before it is treated as compatible with that mod's characters.
+- Ending B's highest-tier gear, if approved, must not be the only rational reward. A and C need their own consequences.
+- Black Division bots stay hostile by default, including while the player works with Janus. A global reputation change is not allowed unless a later row approves a narrow exception.
+
+## Presentation without visits
+
+Acts are groups of trader quests: titles, descriptions, icons, and prerequisite chains. That is the chapter structure for this project. It is not the retail STORY tab. Visit conversations and 3D rooms are out of scope until a separate approval.
+
+## Quests
+
+No quest from the preliminary backlog is approved. A future quest spec needs all of: title, purpose, prerequisites, any story milestone, objectives, locations, evidence, dialogue, failure or alternate conditions, branch effect, rewards, dependencies, feasibility, and a test note. Implementation waits for that row to be Approved.

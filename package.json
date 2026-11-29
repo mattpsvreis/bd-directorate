@@ -1,0 +1,10 @@
+{
+  "name": "BlackDivision.Directorate",
+  "version": "0.1.0",
+  "main": "BlackDivision.Directorate.dll",
+  "author": "unpublished",
+  "license": "All Rights Reserved",
+  "sptVersion": "~4.1.0",
+  "isBundleMod": false,
+  "url": ""
+}
