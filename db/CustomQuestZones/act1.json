@@ -1,0 +1,12 @@
+[
+  {
+    "ZoneId": "bd_directorate_quest1_place_statementofintent",
+    "ZoneName": "bd_directorate_quest1_place_statementofintent",
+    "ZoneLocation": "laboratory",
+    "ZoneType": "placeitem",
+    "FlareType": "",
+    "Position": { "X": "-263.279", "Y": "4.285", "Z": "-375.213" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "0.75", "Y": "0.75", "Z": "0.75" }
+  }
+]

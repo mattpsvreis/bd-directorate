@@ -14,7 +14,7 @@ public class DirectorateLoad(ISptLogger<DirectorateLoad> log) : IOnLoad
 {
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
-        log.Info("Black Division: Directorate loaded. No trader, quest, or item content is registered.");
+    log.Info("Black Division: Directorate content is registered separately.");
         return Task.CompletedTask;
     }
 }

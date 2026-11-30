@@ -6,7 +6,7 @@ These are authoring rules for later specs. They do not approve any plot point. S
 
 - Canonical Tarkov, third-party mod lore, and original proposals stay labeled. Do not write a third-party character's motive as if it were canon or as if that author had agreed.
 - Do not claim Black Division has collapsed, or that every operative is loyal.
-- Janus, if that callsign remains, is not written as a cartoon villain. Trading supports the story. His loyalty stays unresolved until an approved ending says otherwise.
+- Janus is not written as a cartoon villain. Trading supports the story. His loyalty stays unresolved until an approved ending says otherwise.
 - Knowledge and allegiance are separate. Learning a fact does not lock a faction.
 - The player can cooperate with more than one party early. A later approved commitment may close a branch. The stakes of a choice should be understandable without listing every later consequence.
 
@@ -20,8 +20,8 @@ These are authoring rules for later specs. They do not approve any plot point. S
 ## Endings
 
 - A, B, and C must be reachable in the standalone mod if the player meets their approved conditions.
-- D, integration into ISB, is optional and unapproved. Do not describe it as a required ending. It needs earned conditions and, ideally, contact with ISB's author before it is treated as compatible with that mod's characters.
-- Ending B's highest-tier gear, if approved, must not be the only rational reward. A and C need their own consequences.
+- D, integration into ISB, is optional. The concept is approved in END-D: some operators follow Janus, convinced alongside Aishi; TerraGroup loyalists are abandoned as remnants. Do not describe it as a required ending. It still needs earned conditions and contact with ISB's author before it is treated as compatible with that mod's characters.
+- Ending B's highest-tier gear, if approved, must not be the only rational reward. A and C need their own consequences. The ending's name is Exoneration.
 - Black Division bots stay hostile by default, including while the player works with Janus. A global reputation change is not allowed unless a later row approves a narrow exception.
 
 ## Presentation without visits

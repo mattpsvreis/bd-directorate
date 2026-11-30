@@ -6,16 +6,17 @@ Directorate must be playable as its own campaign. Optional mods may add scenes l
 
 | Mod | Relationship | Project reference |
 |---|---|---|
-| WTT CommonLib | Intended hard dependency of a future quest vertical slice, after a version load test. Not referenced by the skeleton. | None yet |
+| WTT CommonLib | Hard dependency. `com.wtt.commonlib` `~3.0.8`. Loaded and played on SPT 4.1.6. | Project reference |
 | WTT Content Backport | Hard only if a future item template does not exist on the 0.16 database. | None |
 | VisitAPI | Optional on the player's install. Supplies the 1.x story and, if ever approved, visit dialogue. | None |
 | Storyline backport | Optional content pack for VisitAPI. Unfinished. Read its quest status later only when those quests exist. Do not edit its files. | None |
-| WTT Black Division [REDACTED] | Optional bots and faction encounters. | None |
+| WTT Black Division [REDACTED] | Required install. Unused until a later row approves bots or ids. 4.1.6 compatibility is not verified. Not a compile reference. | None |
 | ISB Aishi | Optional narrative integration. | None |
 | ISB Special Forces | Optional bots and intelligence objectives. | None |
 | Lotus | Optional side line, not required for endings A–C. | None |
+| Manimals 1.0 Labs Office Backport | Hard dependency for the campaign. The Act I sofa plant and dossier spawn are in that room, and later quests are expected to use it again. Not a compile reference. | None |
 
-Do not take a compile-time dependency on VisitAPI, ISB, Lotus, or Black Division. Detect presence later by mod metadata or by database records, and degrade when they are missing. A mod being installed does not prove a particular item id, bot id, or API exists.
+Do not take a compile-time dependency on VisitAPI, ISB, Lotus, or Black Division. Detect optional mods later by mod metadata or by database records, and degrade when they are missing. Black Division must be installed even while Directorate does not use it. A mod being installed does not prove a particular item id, bot id, or API exists.
 
 Do not edit vanilla quests, vanilla ending logic, or another author's quests, trader, or lore.
 
@@ -27,21 +28,21 @@ Whether a WTT quest condition that names a missing quest id is safe is Research 
 
 ## Profile warning
 
-Server mods that add traders, quests, or items are often unsafe to remove from a profile that already saved them. This skeleton adds none of those. The moment a later build does, the README and this file must say so, and removal must be tested before anyone is told it is safe.
+`0.2.0` adds Janus, Unsolicited Contact, the dossier, and the statement. Removing the mod from a profile that has saved them has not been tested. Do not treat removal as safe.
 
 ## Combination matrix
 
-"Core" means Directorate plus the future WTT dependency only. Other cells are planned behavior, not implemented behavior.
+"Core" means Directorate, WTT CommonLib 3.0.8, a required WTT Black Division install, and the Manimals Labs office backport. The played slice is Unsolicited Contact. Later cells are planned, not built.
 
 | Install | Planned experience |
 |---|---|
-| Core | Full campaign and endings A, B, and C, once those endings are approved and built. |
+| Core | Full campaign and endings A, B, and C, once those endings are approved and built. WTT Black Division is installed and unused until a later row approves its bots or ids. The Manimals Labs office is required. |
+| Without the Manimals office | The campaign is not playable. Act I cannot be completed, and later quests that use that room cannot be completed. |
 | Core + story pack | Same campaign, with optional gates that observe story quest completion. Vanilla endings stay untouched. |
-| Core + WTT Black Division | Extra faction objectives where that mod's ids are confirmed. |
-| Core + ISB Aishi and/or Special Forces | Optional scenes. Ending D stays unavailable until separately approved. |
+| Core + ISB Aishi and/or Special Forces | Optional scenes. Ending D's split is approved and stays unavailable until reconciliation terms and author coordination are done. |
 | Core + Lotus | Optional side line only. |
 | Story pack or ISB without Directorate | Unchanged. This mod does not patch them. |
 
 ## Load order
 
-No load-order dependency is declared in the skeleton. When WTT is referenced, its GUID and version range will be recorded here after the version spike.
+`package.json` and `ModMetadata` declare `com.wtt.commonlib` `~3.0.8`. WTT must load before Directorate registers quests and items.

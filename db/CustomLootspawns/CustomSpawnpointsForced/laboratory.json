@@ -1,0 +1,33 @@
+{
+  "laboratory": [
+    {
+      "locationId": "bd-directorate-dossier",
+      "probability": 1,
+      "template": {
+        "Id": "bd-directorate-dossier",
+        "IsContainer": false,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": { "x": -266.907, "y": 4.938, "z": -374.339 },
+        "Rotation": { "x": 0, "y": 0, "z": 0 },
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "IsAlwaysSpawn": true,
+        "Root": "674b10c0a1b2c3d4e5f60731",
+        "Items": [
+          {
+            "_id": "674b10c0a1b2c3d4e5f60731",
+            "_tpl": "674b10c0a1b2c3d4e5f60701",
+            "upd": { "StackObjectsCount": 1 }
+          }
+        ]
+      },
+      "itemDistribution": [
+        {
+          "composedKey": { "key": "674b10c0a1b2c3d4e5f60701" },
+          "relativeProbability": 1
+        }
+      ]
+    }
+  ]
+}

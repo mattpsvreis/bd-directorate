@@ -24,7 +24,7 @@ Each row is one claim. "Verified" means a cited source supports that sentence. I
 
 ## Original proposals
 
-Janus, the Directorate, Continuity Protocol, Shadow War, act names, the quest-name backlog, loyalty tier names, and endings A–D are original fan material. All are Proposed. None are canon and none are approved.
+Janus's callsign is approved (CHR-01). His role and the campaign premise are approved (CHR-02) as project fiction, not as a quoted canonical source. The six-act outline is approved only as a placeholder (ACT-01): names, order, and level bands are not final, and story milestones outrank level bands. Shadow War and the quest-name backlog stay unapproved until the register says otherwise. The External through Compartmentalized Asset tier names, and intelligence barters, are rejected (RWD-01). TRD-02's numeric loyalty levels are the approved placeholder. Endings A, B, C, and D are approved as dismantlement, exoneration, neutrality, and the ISB split. Ending C has no vanilla mapping yet. Ending D still needs reconciliation terms and coordination with ISB's author.
 
 ## Technical facts used for the skeleton
 
