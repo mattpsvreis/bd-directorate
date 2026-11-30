@@ -218,5 +218,109 @@
       "Started": [],
       "Success": []
     }
+  },
+  "674b10c0a1b2c3d4e5f60714": {
+    "QuestName": "Act I: Missing Inventory",
+    "_id": "674b10c0a1b2c3d4e5f60714",
+    "traderId": "674b10c0a1b2c3d4e5f60718",
+    "type": "Completion",
+    "location": "any",
+    "image": "/files/quest/icon/quest3.png",
+    "acceptanceAndFinishingSource": "eft",
+    "arenaLocations": [],
+    "instantComplete": false,
+    "isKey": false,
+    "secretQuest": false,
+    "gameModes": [],
+    "progressSource": "eft",
+    "rankingModes": [],
+    "side": "Pmc",
+    "sideExclusive": "Pmc",
+    "description": "674b10c0a1b2c3d4e5f60714 description",
+    "startedMessageText": "674b10c0a1b2c3d4e5f60714 startedMessageText",
+    "successMessageText": "674b10c0a1b2c3d4e5f60714 successMessageText",
+    "failMessageText": "674b10c0a1b2c3d4e5f60714 failMessageText",
+    "acceptPlayerMessage": "674b10c0a1b2c3d4e5f60714 acceptPlayerMessage",
+    "declinePlayerMessage": "674b10c0a1b2c3d4e5f60714 declinePlayerMessage",
+    "completePlayerMessage": "674b10c0a1b2c3d4e5f60714 completePlayerMessage",
+    "changeQuestMessageText": "674b10c0a1b2c3d4e5f60714 changeQuestMessageText",
+    "name": "674b10c0a1b2c3d4e5f60714 name",
+    "note": "674b10c0a1b2c3d4e5f60714 note",
+    "restartable": false,
+    "canShowNotificationsInGame": true,
+    "status": 0,
+    "conditions": {
+      "AvailableForStart": [
+        {
+          "availableAfter": 0,
+          "conditionType": "Quest",
+          "dispersion": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f60771",
+          "index": 0,
+          "parentId": "",
+          "status": [4],
+          "target": "674b10c0a1b2c3d4e5f60712",
+          "visibilityConditions": []
+        }
+      ],
+      "AvailableForFinish": [
+        {
+          "conditionType": "FindItem",
+          "countInRaid": false,
+          "dogtagLevel": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f60772",
+          "index": 0,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "isEncoded": false,
+          "maxDurability": 100,
+          "minDurability": 0,
+          "onlyFoundInRaid": true,
+          "parentId": "",
+          "target": ["674b10c0a1b2c3d4e5f60704"],
+          "value": 1,
+          "visibilityConditions": []
+        },
+        {
+          "conditionType": "LeaveItemAtLocation",
+          "dogtagLevel": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f60773",
+          "index": 1,
+          "isEncoded": false,
+          "maxDurability": 100,
+          "minDurability": 0,
+          "onlyFoundInRaid": false,
+          "parentId": "",
+          "plantTime": 20,
+          "target": ["674b10c0a1b2c3d4e5f60704"],
+          "value": 1,
+          "visibilityConditions": [],
+          "zoneId": "bd_directorate_quest1_place_statementofintent"
+        }
+      ],
+      "Fail": []
+    },
+    "rewards": {
+      "Fail": [],
+      "Started": [],
+      "Success": [
+        {
+          "availableInGameEditions": [],
+          "id": "674b10c0a1b2c3d4e5f60774",
+          "index": 0,
+          "isHidden": false,
+          "target": "674b10c0a1b2c3d4e5f60718",
+          "type": "TraderStanding",
+          "unknown": false,
+          "value": 0.05
+        }
+      ]
+    }
   }
 }

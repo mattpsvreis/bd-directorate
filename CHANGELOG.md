@@ -6,6 +6,16 @@ Versions follow `major.minor.patch`.
 - **Minor** — a new approved story beat, quest, ending, or feature that does not invalidate what a previous release already saved.
 - **Patch** — corrections, documentation, and compatibility fixes that do not add story.
 
+## 0.4.0
+
+Act I: Missing Inventory, played through on the same SPT 4.1.6 setup. Quest id `674b10c0a1b2c3d4e5f60714`. Text is in `storyline-assort.md`. It can be accepted after Secure Line.
+
+- Accept and success text are Janus's. Reward is +0.05 standing with him.
+- The plant reuses the Labs sofa from Unsolicited Contact.
+- The ledger spawns on the Reserve desk at `-163.974, 0.422, 34.387` only while the quest is accepted. The server map id is `rezervbase`. The point is part of the map's loose loot, and the raid removes it unless the quest is accepted.
+- Munitions Inventory Ledger, `674b10c0a1b2c3d4e5f60704`. The grid label is the same as the full name. It clones base item `6575a6ca8778e96ded05a802` and uses the Rogue intel maps bundle from WTT Content Backport `2.0.7`. Content Backport is required for that mesh.
+- Quest loot is a row in `QuestSpawns` and a forced spawn file. `QuestLoot` keeps that point while the row's rule says it should be there, and removes it otherwise. The dossier, the radio, and the ledger share that path. A later quest adds a row.
+
 ## 0.3.0
 
 Second quest, played through on the same SPT 4.1.6 setup. Text is in `storyline-assort.md`.

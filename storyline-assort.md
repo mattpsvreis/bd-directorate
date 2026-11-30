@@ -8,15 +8,17 @@ Inside each quest, record purpose, prerequisites, objectives, choices, which bra
 
 ## Tree
 
-Proposed only beyond this quest. No later quest ids have been assigned.
+Missing Inventory is played in `0.4.0`. Later Act I quests stay Proposed and have no ids.
 
 ```text
 Prologue
   Unsolicited Contact (Approved)
   Secure Line (Approved)
+Act I — New Acquaintances
+  Missing Inventory (Approved)
 ```
 
-Extracting with the dossier unlocks Janus. Accepting the first quest is the contact. Planting the statement and turning it in is his reply. Secure Line is the radio. Later acts are not attached.
+Extracting with the dossier unlocks Janus. Accepting the first quest is the contact. Planting the statement and turning it in is his reply. Secure Line is the radio. Completing it makes Act I: Missing Inventory available. The rest of the Act I outline is in `docs/source/act1-narrative-reference.md`.
 
 ## Quests
 
@@ -65,7 +67,45 @@ Extracting with the dossier unlocks Janus. Accepting the first quest is the cont
 - Requires: Prologue: Unsolicited Contact completed.
 - Item: Modified COFDM Radio Communicator, cloned from the Military COFDM Wireless Signal Transmitter. Not sellable, not tradable. Quest item. Same desk point as the dossier, and only while this quest is accepted.
 - Objectives: locate it in The Laboratory's Manager's Office, found in raid. Survive and extract from The Laboratory.
-- Turn-in is the success message in the locale. It opens Act I later. No reward, no assortment, no service.
+- Turn-in is the success message in the locale. It makes Act I: Missing Inventory available. No reward, no assortment, no service.
 - Thumbnail: `res/questing/thumbnails/quest2/quest2.png`.
+
+</details>
+
+<details>
+<summary>Act I: Missing Inventory — <code>674b10c0a1b2c3d4e5f60714</code> — Approved</summary>
+
+- Purpose: Janus asks for an inventory ledger from before the evacuation. The records look ordinary. He wants the discrepancies between what was recorded and what was delivered. The player may connect that he has military records from before Tarkov's collapse. That connection is not in the quest text, and it is not guaranteed.
+- Requires: Prologue: Secure Line completed.
+- Accept message and task description:
+
+> Hello again. There is a matter I'd like you to look into.
+>
+> The military administrative office at the Reserve base should still contain records of equipment received and distributed prior to the evacuation. I'm particularly interested in an inventory ledger that was kept there.
+>
+> The records currently available to me are incomplete, and I'd like to establish whether certain discrepancies are merely administrative in nature.
+>
+> Locate the ledger and return it to our usual point of correspondence. Leave it underneath the sofa, as you did with your statement.
+
+- Item: Munitions Inventory Ledger, `674b10c0a1b2c3d4e5f60704`. The short name is the same as the full name. Cloned from base item `6575a6ca8778e96ded05a802`. The mesh is WTT Content Backport's Rogue intel maps bundle, `item_barter_info_maps.bundle`. 2×1, 0.27 kg. Not sellable. Examined by default. Description: a ledger of munitions received and issued before the evacuation. It comes with locations to check: six supply caches across Customs, Woods, and Shoreline.
+- Objectives:
+  - Retrieve the Munitions Inventory Ledger from the military administrative office on Reserve. Found in raid. Loose loot on the desk, position `-163.974, 0.422, 34.387`, rotation `0, 0, 0`, map `rezervbase`. The marker export labeled the map `reserve`. It spawns only while this quest is accepted, the same rule as the radio. The desk is in the locked room on the third floor of the black pawn, north side. The key named for that room is RB-OB. Vanilla calls RB-OB the key to the eastern barracks duty officer's room.
+  - Place the inventory ledger under the sofa in The Laboratory's Manager's Office. Same zone as the statement, `bd_directorate_quest1_place_statementofintent`. Twenty seconds, same as that plant.
+- Choices: None.
+- Opens: Nothing.
+- Closes: Nothing.
+- Rewards: +0.05 standing with Janus. No items, no money, no assortment.
+- Turn-in:
+
+> I've received the ledger.
+>
+> I appreciate your assistance. You'll find that I make a point of compensating those who make themselves useful to me.
+>
+> I'll be in contact soon.
+
+- Thumbnail: `res/questing/thumbnails/quest3/quest3.png`.
+- If the spawn point is wrong: the ledger is not on that desk. The plant can still be completed once the item is in the stash.
+- If WTT Content Backport is missing: the ledger still exists, and its mesh bundle does not. The item has no map model in raid.
+- If Manimals' Labs office backport is missing: the plant cannot be completed.
 
 </details>

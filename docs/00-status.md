@@ -1,6 +1,6 @@
 # How to read these documents
 
-Black Division: Directorate is a narrative mod for SPT 4.1. `0.3.0` ships the prologue, Unsolicited Contact and Secure Line. Act I is not written. These files are the working record. When they disagree with chat, the approval register wins.
+Black Division: Directorate is a narrative mod for SPT 4.1. `0.4.0` is the prologue plus Act I: Missing Inventory, played through on SPT 4.1.6. The ledger spawns on the Reserve desk while that quest is accepted. These files are the working record. When they disagree with chat, the approval register wins.
 
 ## Status labels
 
@@ -16,6 +16,10 @@ Only you can move a narrative or gameplay row to Approved, Rejected, or Supersed
 
 ## What is not established
 
-Anything not in the approval register. That includes Janus's specific rank, identity, nationality, and title, every quest after Unsolicited Contact, Ending C's vanilla map, and permission to reuse another author's models, text, or bot data.
+Anything not in the approval register. That includes Janus's specific rank, identity, nationality, and title, every Act I quest after Missing Inventory, Ending C's vanilla map, and permission to reuse another author's models, text, or bot data.
+
+Act I's display name is `Act I: New Acquaintances`. Its first mission is `Act I: Missing Inventory`.
 
 `docs/source/preliminary-design.md` is a draft. Listing an idea there does not approve it.
+
+`docs/source/act1-narrative-reference.md` is the Act I working outline. It is Proposed. Listing a quest or a title there does not approve it, and it does not assign quest ids.

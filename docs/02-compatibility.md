@@ -7,7 +7,7 @@ Directorate must be playable as its own campaign. Optional mods may add scenes l
 | Mod | Relationship | Project reference |
 |---|---|---|
 | WTT CommonLib | Hard dependency. `com.wtt.commonlib` `~3.0.8`. Loaded and played on SPT 4.1.6. | Project reference |
-| WTT Content Backport | Hard only if a future item template does not exist on the 0.16 database. | None |
+| WTT Content Backport | Required. `com.wtt.contentbackport` `~2.0.7` on this 4.1.6 install. The Munitions Inventory Ledger uses its `item_barter_info_maps.bundle`. The clone source is base item `6575a6ca8778e96ded05a802`, not the backport item id. Not a compile reference. | Project reference |
 | VisitAPI | Optional on the player's install. Supplies the 1.x story and, if ever approved, visit dialogue. | None |
 | Storyline backport | Optional content pack for VisitAPI. Unfinished. Read its quest status later only when those quests exist. Do not edit its files. | None |
 | WTT Black Division [REDACTED] | Required install. Unused until a later row approves bots or ids. 4.1.6 compatibility is not verified. Not a compile reference. | None |
@@ -28,8 +28,8 @@ Whether a WTT quest condition that names a missing quest id is safe is Research 
 
 ## Profile warning
 
-`0.3.0` adds Janus, both prologue quests, the dossier, the statement, and the radio. Removing the mod from a profile that has saved them has not been tested. Do not treat removal as safe.
+`0.4.0` adds Act I: Missing Inventory and the Munitions Inventory Ledger on top of Janus, both prologue quests, the dossier, the statement, and the radio. Removing the mod from a profile that has saved them has not been tested. Do not treat removal as safe.
 
 ## Load order
 
-`package.json` and `ModMetadata` declare `com.wtt.commonlib` `~3.0.8`. WTT must load before Directorate registers quests and items.
+`package.json` and `ModMetadata` declare `com.wtt.commonlib` `~3.0.8`. `ModMetadata` also declares `com.wtt.contentbackport` `~2.0.7`. The ledger does not clone that mod's item id. It clones a base item and uses the backport's maps bundle. Both must load before Directorate registers quests and items.

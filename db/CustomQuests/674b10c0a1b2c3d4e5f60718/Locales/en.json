@@ -25,5 +25,15 @@
   "674b10c0a1b2c3d4e5f60712 declinePlayerMessage": "",
   "674b10c0a1b2c3d4e5f60712 completePlayerMessage": "",
   "674b10c0a1b2c3d4e5f60762": "Locate the Black Division Radio Device on The Laboratory's Manager's Office",
-  "674b10c0a1b2c3d4e5f60763": "Survive and extract from The Laboratory"
+  "674b10c0a1b2c3d4e5f60763": "Survive and extract from The Laboratory",
+  "674b10c0a1b2c3d4e5f60714 name": "Act I: Missing Inventory",
+  "674b10c0a1b2c3d4e5f60714 description": "Hello again. There is a matter I'd like you to look into.\n\nThe military administrative office at the Reserve base should still contain records of equipment received and distributed prior to the evacuation. I'm particularly interested in an inventory ledger that was kept there.\n\nThe records currently available to me are incomplete, and I'd like to establish whether certain discrepancies are merely administrative in nature.\n\nLocate the ledger and return it to our usual point of correspondence. Leave it underneath the sofa, as you did with your statement.",
+  "674b10c0a1b2c3d4e5f60714 startedMessageText": "Hello again. There is a matter I'd like you to look into.\n\nThe military administrative office at the Reserve base should still contain records of equipment received and distributed prior to the evacuation. I'm particularly interested in an inventory ledger that was kept there.\n\nThe records currently available to me are incomplete, and I'd like to establish whether certain discrepancies are merely administrative in nature.\n\nLocate the ledger and return it to our usual point of correspondence. Leave it underneath the sofa, as you did with your statement.",
+  "674b10c0a1b2c3d4e5f60714 successMessageText": "I've received the ledger.\n\nI appreciate your assistance. You'll find that I make a point of compensating those who make themselves useful to me.\n\nI'll be in contact soon.",
+  "674b10c0a1b2c3d4e5f60714 failMessageText": "",
+  "674b10c0a1b2c3d4e5f60714 acceptPlayerMessage": "",
+  "674b10c0a1b2c3d4e5f60714 declinePlayerMessage": "",
+  "674b10c0a1b2c3d4e5f60714 completePlayerMessage": "",
+  "674b10c0a1b2c3d4e5f60772": "Retrieve the inventory ledger from the military administrative office on Reserve",
+  "674b10c0a1b2c3d4e5f60773": "Place the inventory ledger under the sofa in The Laboratory's Manager's Office"
 }

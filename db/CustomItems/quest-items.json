@@ -76,5 +76,38 @@
     "addtoTraders": false,
     "addtoBots": false,
     "addtoStaticLootContainers": false
+  },
+  "674b10c0a1b2c3d4e5f60704": {
+    "itemTplToClone": "6575a6ca8778e96ded05a802",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5b47574386f77428ca22b341",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "BackgroundColor": "violet",
+      "QuestItem": false,
+      "DiscardingBlock": true,
+      "CanSellOnRagfair": false,
+      "IsUnsaleable": true,
+      "ItemSound": "item_book",
+      "Width": 2,
+      "Height": 1,
+      "Weight": 0.27,
+      "Prefab": {
+        "path": "assets/content/items/barter/item_barter_info_maps/item_barter_info_maps.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "Munitions Inventory Ledger",
+        "shortName": "Munitions Inventory Ledger",
+        "description": "A ledger of munitions received and issued before the evacuation. It comes with locations to check: six supply caches across Customs, Woods, and Shoreline."
+      }
+    },
+    "fleaPriceRoubles": 0,
+    "handbookPriceRoubles": 0,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false
   }
 }

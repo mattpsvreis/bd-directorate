@@ -22,3 +22,11 @@ Use Directorate Marker (`tools/Marker`), not the WTT zone nudging keys. Those ke
 6. Press **Export**. The file is `BepInEx/plugins/DirectorateMarker/capture.json`.
 
 WTT Client CommonLib can create and export zones, and its F12 fields are display-only. It is not the capture tool for this project.
+
+## Missing Inventory ledger
+
+The export is `docs/capture/act1-reserve-ledger.json`. The live point is in `storyline-assort.md`.
+
+The marker's Location field says `reserve`. The server map id is `rezervbase`, and that is what the spawn hook checks. The scale in the export is the marker box. The item is placed at the position with rotation `0, 0, 0`.
+
+The desk is in the locked room on the third floor of the black pawn, north side. The key named for it is RB-OB.
