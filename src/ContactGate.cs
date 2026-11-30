@@ -32,6 +32,7 @@ public class ContactGate(SaveServer saves, ProfileHelper profiles, ISptLogger<Co
     static ISptLogger<ContactGate> _log = null!;
 
     public static readonly MongoId UnsolicitedContact = new("674b10c0a1b2c3d4e5f60710");
+    public static readonly MongoId SecureLine = new("674b10c0a1b2c3d4e5f60712");
 
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
@@ -139,20 +140,32 @@ public class ContactGate(SaveServer saves, ProfileHelper profiles, ISptLogger<Co
                 if (!string.Equals(locationName, "laboratory", System.StringComparison.OrdinalIgnoreCase))
                     return;
                 __result ??= [];
-                var done = false;
+                var dossier = false;
+                var radio = false;
                 foreach (var profile in _saves.GetProfiles().Values)
                 {
                     var quests = profile?.CharacterData?.PmcData?.Quests;
-                    if (quests?.Any(quest => quest.QId == UnsolicitedContact && quest.Status == QuestStatusEnum.Success) == true)
-                        done = true;
+                    if (quests == null)
+                        continue;
+                    if (quests.Any(quest => quest.QId == UnsolicitedContact && quest.Status == QuestStatusEnum.Success))
+                        dossier = true;
+                    if (quests.Any(quest => quest.QId == SecureLine && quest.Status == QuestStatusEnum.Started))
+                        radio = true;
                 }
                 __result = __result
-                    .Where(point => point.Items == null || !point.Items.Any(item => item.Template == ContentLoad.DossierId))
+                    .Where(point => point.Items == null || !point.Items.Any(item =>
+                        item.Template == ContentLoad.DossierId || item.Template == ContentLoad.RadioId))
                     .ToList();
-                if (done)
-                    return;
-                __result.Add(DossierPoint());
-                _log.Debug(DirectorateLog.RedText("[BLACK DIVISION: DIRECTORATE] Dossier placed on the Lab desk."));
+                if (!dossier)
+                {
+                    __result.Add(DeskPoint("bd-directorate-dossier", "674b10c0a1b2c3d4e5f60731", ContentLoad.DossierId, new Vector3(0, 0, 0)));
+                    _log.Debug(DirectorateLog.RedText("[BLACK DIVISION: DIRECTORATE] Dossier placed on the Laboratory desk."));
+                }
+                if (radio)
+                {
+                    __result.Add(DeskPoint("bd-directorate-radio", "674b10c0a1b2c3d4e5f60732", ContentLoad.RadioId, new Vector3(-90, 0, 0)));
+                    _log.Debug(DirectorateLog.RedText("[BLACK DIVISION: DIRECTORATE] Radio placed on the Laboratory desk."));
+                }
             }
             catch (System.Exception e)
             {
@@ -161,17 +174,17 @@ public class ContactGate(SaveServer saves, ProfileHelper profiles, ISptLogger<Co
         }
     }
 
-    static SpawnpointTemplate DossierPoint()
+    static SpawnpointTemplate DeskPoint(string id, string rootId, MongoId template, Vector3 rotation)
     {
-        var root = new MongoId("674b10c0a1b2c3d4e5f60731");
+        var root = new MongoId(rootId);
         return new SpawnpointTemplate
         {
-            Id = "bd-directorate-dossier",
+            Id = id,
             IsContainer = false,
             UseGravity = false,
             RandomRotation = false,
             Position = new Vector3(-266.907f, 4.938f, -374.339f),
-            Rotation = new Vector3(0, 0, 0),
+            Rotation = rotation,
             IsAlwaysSpawn = true,
             IsGroupPosition = false,
             Root = root,
@@ -180,7 +193,7 @@ public class ContactGate(SaveServer saves, ProfileHelper profiles, ISptLogger<Co
                 new SptLootItem
                 {
                     Id = root,
-                    Template = ContentLoad.DossierId,
+                    Template = template,
                     Upd = new Upd { StackObjectsCount = 1, SpawnedInSession = true }
                 }
             ]

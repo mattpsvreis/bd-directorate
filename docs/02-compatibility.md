@@ -28,7 +28,7 @@ Whether a WTT quest condition that names a missing quest id is safe is Research 
 
 ## Profile warning
 
-`0.2.0` adds Janus, Unsolicited Contact, the dossier, and the statement. Removing the mod from a profile that has saved them has not been tested. Do not treat removal as safe.
+`0.3.0` adds Janus, both prologue quests, the dossier, the statement, and the radio. Removing the mod from a profile that has saved them has not been tested. Do not treat removal as safe.
 
 ## Load order
 

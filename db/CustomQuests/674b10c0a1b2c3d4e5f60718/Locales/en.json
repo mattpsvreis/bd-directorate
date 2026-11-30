@@ -1,5 +1,5 @@
 {
-  "laboratory Name": "The Lab",
+  "laboratory Name": "The Laboratory",
   "674b10c0a1b2c3d4e5f60718 Nickname": "Janus",
   "674b10c0a1b2c3d4e5f60718 FullName": "Janus",
   "674b10c0a1b2c3d4e5f60718 FirstName": "Janus",
@@ -15,5 +15,15 @@
   "674b10c0a1b2c3d4e5f60710 completePlayerMessage": "",
   "674b10c0a1b2c3d4e5f60752": "Construct the Intelligence Center level 1",
   "674b10c0a1b2c3d4e5f60753": "Craft the Statement of Intent",
-  "674b10c0a1b2c3d4e5f60754": "Stash the Statement of Intent under the sofa in the Lab back office"
+  "674b10c0a1b2c3d4e5f60754": "Stash the Statement of Intent under the sofa in The Laboratory's Manager's Office",
+  "674b10c0a1b2c3d4e5f60712 name": "Prologue: Secure Line",
+  "674b10c0a1b2c3d4e5f60712 description": "Janus is contacting you on that discovered frequency. You should probably listen to what he has to say.",
+  "674b10c0a1b2c3d4e5f60712 startedMessageText": "Hello again.\n\nOur continued use of this frequency is not without risk. It was decommissioned for a reason, and I intend to keep it that way.\n\nI've arranged for a communications device to be left at the same office you left your statement. It operates on an encrypted frequency reserved for our correspondence.\n\nRetrieve it and return to wherever you are hiding. We will continue our conversation from there.",
+  "674b10c0a1b2c3d4e5f60712 successMessageText": "Hello again. I am receiving you clearly. Good.\n\nFrom this point forward, all correspondence between us will take place through this device. Keep it in your possession and refrain from attempting to modify its configuration.\n\nNow that we have established a proper line of communication, perhaps we can discuss your circumstances in greater detail.",
+  "674b10c0a1b2c3d4e5f60712 failMessageText": "",
+  "674b10c0a1b2c3d4e5f60712 acceptPlayerMessage": "",
+  "674b10c0a1b2c3d4e5f60712 declinePlayerMessage": "",
+  "674b10c0a1b2c3d4e5f60712 completePlayerMessage": "",
+  "674b10c0a1b2c3d4e5f60762": "Locate the Black Division Radio Device on The Laboratory's Manager's Office",
+  "674b10c0a1b2c3d4e5f60763": "Survive and extract from The Laboratory"
 }

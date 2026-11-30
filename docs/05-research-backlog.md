@@ -1,10 +1,10 @@
 # Research backlog
 
-`0.2.0` answered the rows that blocked the first quest. The rest still block later work. Do not turn a guess into a quest condition.
+The prologue answered the rows that blocked the first quests. The rest still block later work. Do not turn a guess into a quest condition.
 
 | ID | Question | Why it blocks work | Status |
 |---|---|---|---|
-| R1 | Which WTT CommonLib build loads on SPT 4.1.6? Forge has advertised a 4.0.13 line; NuGet also shows 3.x. | The quest runtime cannot be referenced until this is known. | `3.0.8` loads and ran `0.2.0`. Other lines are not tested. |
+| R1 | Which WTT CommonLib build loads on SPT 4.1.6? Forge has advertised a 4.0.13 line; NuGet also shows 3.x. | The quest runtime cannot be referenced until this is known. | `3.0.8` loads and ran the prologue. Other lines are not tested. |
 | R2 | Which WTT Content Backport build matches that CommonLib and this SPT version? | Only needed when an item template is absent from 0.16. | Research Required |
 | R3 | What are the story-pack quest ids, in order, for each chapter, and which ids correspond to terminal outcomes? `variables/groups.json` has ids without names. | Ending C and story gates need a real map. | Research Required |
 | R4 | After the player finishes a story ending, does that quest status remain on the profile so another mod can read it? | Gates that fire late depend on this. | Research Required |

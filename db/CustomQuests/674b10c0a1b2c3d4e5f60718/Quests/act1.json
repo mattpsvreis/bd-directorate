@@ -110,5 +110,113 @@
         }
       ]
     }
+  },
+  "674b10c0a1b2c3d4e5f60712": {
+    "QuestName": "Prologue: Secure Line",
+    "_id": "674b10c0a1b2c3d4e5f60712",
+    "traderId": "674b10c0a1b2c3d4e5f60718",
+    "type": "Completion",
+    "location": "laboratory",
+    "image": "/files/quest/icon/quest2.png",
+    "acceptanceAndFinishingSource": "eft",
+    "arenaLocations": [],
+    "instantComplete": false,
+    "isKey": false,
+    "secretQuest": false,
+    "gameModes": [],
+    "progressSource": "eft",
+    "rankingModes": [],
+    "side": "Pmc",
+    "sideExclusive": "Pmc",
+    "description": "674b10c0a1b2c3d4e5f60712 description",
+    "startedMessageText": "674b10c0a1b2c3d4e5f60712 startedMessageText",
+    "successMessageText": "674b10c0a1b2c3d4e5f60712 successMessageText",
+    "failMessageText": "674b10c0a1b2c3d4e5f60712 failMessageText",
+    "acceptPlayerMessage": "674b10c0a1b2c3d4e5f60712 acceptPlayerMessage",
+    "declinePlayerMessage": "674b10c0a1b2c3d4e5f60712 declinePlayerMessage",
+    "completePlayerMessage": "674b10c0a1b2c3d4e5f60712 completePlayerMessage",
+    "changeQuestMessageText": "674b10c0a1b2c3d4e5f60712 changeQuestMessageText",
+    "name": "674b10c0a1b2c3d4e5f60712 name",
+    "note": "674b10c0a1b2c3d4e5f60712 note",
+    "restartable": false,
+    "canShowNotificationsInGame": true,
+    "status": 0,
+    "conditions": {
+      "AvailableForStart": [
+        {
+          "availableAfter": 0,
+          "conditionType": "Quest",
+          "dispersion": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f60761",
+          "index": 0,
+          "parentId": "",
+          "status": [4],
+          "target": "674b10c0a1b2c3d4e5f60710",
+          "visibilityConditions": []
+        }
+      ],
+      "AvailableForFinish": [
+        {
+          "conditionType": "FindItem",
+          "countInRaid": false,
+          "dogtagLevel": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f60762",
+          "index": 0,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "isEncoded": false,
+          "maxDurability": 100,
+          "minDurability": 0,
+          "onlyFoundInRaid": true,
+          "parentId": "",
+          "target": ["674b10c0a1b2c3d4e5f60703"],
+          "value": 1,
+          "visibilityConditions": []
+        },
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "conditionType": "Location",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f60764",
+                "target": ["laboratory"]
+              },
+              {
+                "conditionType": "ExitStatus",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f60765",
+                "status": ["Survived"]
+              }
+            ],
+            "id": "674b10c0a1b2c3d4e5f60766"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f60763",
+          "index": 1,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Completion",
+          "value": 1,
+          "visibilityConditions": []
+        }
+      ],
+      "Fail": []
+    },
+    "rewards": {
+      "Fail": [],
+      "Started": [],
+      "Success": []
+    }
   }
 }

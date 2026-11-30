@@ -1,6 +1,6 @@
 # How to read these documents
 
-Black Division: Directorate is a narrative mod for SPT 4.1. `0.2.0` ships Unsolicited Contact and nothing after it. These files are the working record. When they disagree with chat, the approval register wins.
+Black Division: Directorate is a narrative mod for SPT 4.1. `0.3.0` ships the prologue, Unsolicited Contact and Secure Line. Act I is not written. These files are the working record. When they disagree with chat, the approval register wins.
 
 ## Status labels
 

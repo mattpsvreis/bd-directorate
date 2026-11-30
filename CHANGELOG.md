@@ -6,12 +6,19 @@ Versions follow `major.minor.patch`.
 - **Minor** — a new approved story beat, quest, ending, or feature that does not invalidate what a previous release already saved.
 - **Patch** — corrections, documentation, and compatibility fixes that do not add story.
 
+## 0.3.0
+
+Second quest, played through on the same SPT 4.1.6 setup. Text is in `storyline-assort.md`.
+
+- Prologue: Secure Line. The Modified COFDM Radio Communicator spawns on the dossier desk only while the quest is accepted. It uses the military transmitter mesh and the `quest2` thumbnail.
+- The radio is laid flat on the desk.
+
 ## 0.2.0
 
 First playable quest, played through on SPT 4.1.6 with WTT CommonLib 3.0.8. The quest text, coordinates, and gates are in `storyline-assort.md`.
 
 - Janus unlocks at level 10 when the dossier is in the stash. Loyalty 1, dollars only, no stock and no services.
-- The quest is titled Prologue: Unsolicited Contact. Proof of Intent was folded into it. The dossier is the unlock, not an objective. The prologue is expected to gain one more quest; it is not written.
+- Prologue: Unsolicited Contact. Proof of Intent was folded into it. The dossier is the unlock, not an objective.
 - Intelligence Center level 1, craft the statement, plant it under the sofa. The craft consumes the dossier. The plant consumes the statement.
 - Accepting mails Janus's letter. The vanilla quest-mail modal did not open for him.
 

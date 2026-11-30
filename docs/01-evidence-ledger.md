@@ -29,6 +29,6 @@ Approved fiction is in the register, not here.
 | Claim | Status | Source |
 |---|---|---|
 | SPT 4.1 server mods are C#. Items must be added before profiles load. Removing a mod that added traders, quests, or items can make an existing profile unsafe. | Verified | https://wiki.sp-tushonka.com/en/SPT_4x/Mod_Types and the SPT 4.1.3 server-change notes on item registration order. |
-| WTT CommonLib can register BSG-shaped quest JSON, locales, icons, zones, and quest-unlocked assort. Invalid quest JSON prevents the mod from loading. | Verified. `3.0.8` ran this release on SPT 4.1.6. | https://github.com/WelcomeToTarkov/WTT-CommonLib/ and the `0.2.0` playthrough. |
+| WTT CommonLib can register BSG-shaped quest JSON, locales, icons, zones, and quest-unlocked assort. Invalid quest JSON prevents the mod from loading. | Verified. `3.0.8` ran this release on SPT 4.1.6. | https://github.com/WelcomeToTarkov/WTT-CommonLib/ and the prologue playthrough. |
 | SPT 4.1.6's client generation does not include the 1.x story by itself. That story is the optional VisitAPI pack above. | Verified for this workspace's backport | Storyline-Backport README: target SPT 4.1 / EFT 0.16, content from EFT 1.1. |
 | Unity 2022.3.43 is the engine version stated for EFT 0.16 and 1.1 room bundles. | Verified as that pack's pipeline note | Storyline-Backport README. It is not a completed original-item tutorial for this mod. |

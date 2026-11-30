@@ -13,10 +13,10 @@ Proposed only beyond this quest. No later quest ids have been assigned.
 ```text
 Prologue
   Unsolicited Contact (Approved)
-  one more quest, not written
+  Secure Line (Approved)
 ```
 
-Extracting with the dossier unlocks Janus. Accepting the quest is the contact. Planting the statement and turning the quest in is his reply. The prologue is not finished. Later acts are not attached.
+Extracting with the dossier unlocks Janus. Accepting the first quest is the contact. Planting the statement and turning it in is his reply. Secure Line is the radio. Later acts are not attached.
 
 ## Quests
 
@@ -55,5 +55,17 @@ Extracting with the dossier unlocks Janus. Accepting the quest is the contact. P
 - Turn-in: Janus reinstates the channel as the line between him and the player, gives the callsign only, calls himself a high ranking operative of Black Division, and says he may be in contact again.
 - Thumbnail: `res/questing/thumbnails/quest1/quest1.png`.
 - If Manimals' Labs office backport is missing: the room is not there, so the item cannot be found and the plant cannot be completed.
+
+</details>
+
+<details>
+<summary>Prologue: Secure Line — <code>674b10c0a1b2c3d4e5f60712</code> — Approved</summary>
+
+- Purpose: A persistent channel. Not membership, recruitment, or trust. Nothing substantial about Black Division or its operations.
+- Requires: Prologue: Unsolicited Contact completed.
+- Item: Modified COFDM Radio Communicator, cloned from the Military COFDM Wireless Signal Transmitter. Not sellable, not tradable. Quest item. Same desk point as the dossier, and only while this quest is accepted.
+- Objectives: locate it in The Laboratory's Manager's Office, found in raid. Survive and extract from The Laboratory.
+- Turn-in is the success message in the locale. It opens Act I later. No reward, no assortment, no service.
+- Thumbnail: `res/questing/thumbnails/quest2/quest2.png`.
 
 </details>

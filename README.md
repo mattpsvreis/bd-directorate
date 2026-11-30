@@ -1,6 +1,6 @@
 # Black Division: Directorate
 
-Standalone SPT narrative mod. `0.2.0` is one playable quest, Unsolicited Contact. Read `docs/00-status.md` before adding story or quests.
+Standalone SPT narrative mod. `0.3.0` is the prologue: Unsolicited Contact and Secure Line. Read `docs/00-status.md` before adding story or quests.
 
 ## Identity
 
@@ -13,7 +13,7 @@ Standalone SPT narrative mod. `0.2.0` is one playable quest, Unsolicited Contact
 
 Both paths are relative to the SPT install root, the folder that contains `SPT_Runtime` and `BepInEx`. There is no client plugin in this repository yet. When one is added, it uses the same GUID and the `BD-Directorate` plugin folder. The assembly and C# namespace stay `BlackDivision.Directorate`.
 
-Design target: SPT 4.1.6. The mod compiles against the SPT 4.1.0 NuGet packages so the assembly is not locked to one machine's server DLLs, and the metadata range is `~4.1.0`. `0.2.0` was played through on 4.1.6.
+Design target: SPT 4.1.6. The mod compiles against the SPT 4.1.0 NuGet packages so the assembly is not locked to one machine's server DLLs, and the metadata range is `~4.1.0`. `0.3.0` was played through on 4.1.6.
 
 ## What this repository is
 

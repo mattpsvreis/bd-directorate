@@ -30,4 +30,4 @@ Acts are groups of trader quests: titles, descriptions, icons, and prerequisite 
 
 ## Quests
 
-Unsolicited Contact is the only approved quest, and it is in `storyline-assort.md`. A later quest spec needs title, purpose, prerequisites, objectives, locations, dialogue, branch effect, rewards, and dependencies. Implementation waits for that row to be Approved.
+The prologue quests are approved and in `storyline-assort.md`. Act I is not written. A later quest spec needs title, purpose, prerequisites, objectives, locations, dialogue, branch effect, rewards, and dependencies. Implementation waits for that row to be Approved.
