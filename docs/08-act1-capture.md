@@ -4,10 +4,7 @@ The two points are already measured. Values are in `docs/capture/act1-laboratory
 
 ## Result
 
-| Spot | Id | Position | Scale |
-|---|---|---|---|
-| Statement under the sofa | `bd_directorate_quest1_place_statementofintent` | `-263.279, 4.285, -375.213` | `0.75` |
-| Dossier on the desk | `bd-directorate-dossier` | `-266.907, 4.938, -374.339` | loose loot, not a plant box |
+Live values are in `storyline-assort.md`. The marker export in `docs/capture/` is the measurement session, including an earlier desk point that is not used.
 
 The dossier export was labeled `placeitem` in the tool. It is the loose-loot point, not a second plant zone. The id spelling `bdd` is not a final item id.
 

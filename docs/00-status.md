@@ -16,9 +16,6 @@ Only you can move a narrative or gameplay row to Approved, Rejected, or Supersed
 
 ## What is not established
 
-- Janus's specific rank, identity, nationality, and title. The callsign is Janus. The Unsolicited Contact turn-in calls him a high ranking operative. His operational role and the campaign premise are approved in CHR-02. Endings A–D are approved at the outcome level. Ramifications, Ending C's vanilla map, Janus's fate on A–C, and Ending D's author coordination are not done.
-- Any quest, dialogue line, reward, or ending condition after Unsolicited Contact
-- A pinned WTT Content Backport version. CommonLib `3.0.8` is the version this release loads.
-- Permission to reuse another author's models, text, or bot data
+Anything not in the approval register. That includes Janus's specific rank, identity, nationality, and title, every quest after Unsolicited Contact, Ending C's vanilla map, and permission to reuse another author's models, text, or bot data.
 
-The file `docs/source/preliminary-design.md` is a draft. Listing an idea there does not approve it.
+`docs/source/preliminary-design.md` is a draft. Listing an idea there does not approve it.

@@ -14,19 +14,9 @@
 | R8 | WTT Black Division bot role names on a 4.1.6 server, and whether referencing a missing role is safe. | The mod is a required install. Directorate does not reference its roles until this is known and a later row approves using them. | Research Required |
 | R9 | Smallest original static item path: Blender export, Unity 2022.3.43 bundle, icon, WTT or SPT registration, on a clean SPT 4.1.6 profile. | No custom mesh until this is written as steps that have been tried. | Research Required |
 | R10 | SPT quest condition types available through WTT for branches: previous quest, quest failure, counter, find item, trader standing, level. | Chapter gates and mutually exclusive endings need the ones that actually exist. | Research Required |
-| R11 | Can a loose item spawn in the Labs office while Janus is locked? | Unsolicited Contact starts from the dossier, before the trader exists. | Yes. The desk spawn is injected after loot generation and does not wait for the trader. |
-| R12 | Can trader visibility, quest availability, and assortment access be gated separately? | Janus unlocks with an empty assortment and no services. Unsolicited Contact pays no reputation. | Yes for this quest. He unlocks before turn-in and still does not buy, sell, repair, or insure. |
+| R11 | Can a loose item spawn in the Labs office while Janus is locked? | The dossier has to exist before the trader does. | Yes. Spawn does not wait for the trader. |
+| R12 | Can trader visibility, quest availability, and assortment access be gated separately? | Janus has to unlock without opening a shop. | Yes. He unlocks with no stock and no services. |
 | R13 | Can a hideout recipe stay locked until the dossier is found, then unlock from a quest reward? | WTT recipes have a `locked` field. A production-scheme reward is not documented in the WTT readme. | Research Required |
-| R14 | Hidden Unsolicited Contact: added to the player, absent from the task screen, dossier spawn only after level 10 and one survived `laboratory` raid, completion on extract. | VisitAPI `startOnItems` is not the chosen runtime. WTT quest JSON has no pickup-starts-quest field, and Janus cannot give the quest that unlocks Janus. | Superseded. The shipped quest is viewable. The dossier in stash unlocks Janus. The quest finishes on the plant and turn-in. |
+| R14 | A hidden quest that completes when the dossier is extracted. | WTT has no pickup-starts-quest field, and Janus cannot give the quest that unlocks him. | Superseded by QST-00. The shipped quest is viewable. |
 
-## Chapter UI without visits
-
-The retail STORY tab, journal, and visit button are VisitAPI features. This project does not use them yet.
-
-What WTT quests can do without that UI: a trader task list, quest icons, descriptions that name the act, chains that require an earlier quest, and success or fail branches. That is the chapter structure until a later approval says otherwise.
-
-VisitAPI can also play dialogue over an image or video without a 3D room. That is recorded so it is not forgotten. It is not scheduled.
-
-## Asset tools not yet chosen
-
-Blender, Unity 2022.3.43, and the bundle steps in `docs/06-asset-pipeline.md` are research targets. Installing them is not part of the foundation.
+Chapter presentation is RT-02. Asset steps are `docs/06-asset-pipeline.md`. VisitAPI image dialogue is RT-03 and is not scheduled.

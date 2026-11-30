@@ -8,15 +8,12 @@ Versions follow `major.minor.patch`.
 
 ## 0.2.0
 
-Played from accept through turn-in on SPT 4.1.6 with WTT CommonLib 3.0.8.
+First playable quest, played through on SPT 4.1.6 with WTT CommonLib 3.0.8. The quest text, coordinates, and gates are in `storyline-assort.md`.
 
-- Janus is a locked trader. He unlocks at level 10 once the Black Division Communications Dossier is in the stash. The copy is marked found in raid when he unlocks. He stays at loyalty 1 until level 80, 15 reputation, and 100000 USD spent. He deals in dollars only. He has no stock, and he does not buy, repair, or insure.
-- The dossier is loose loot on the Lab office desk at `-266.907, 4.938, -374.339`. It uses the base-game intelligence folder mesh, is 1×2, and spawns on every Labs raid until Unsolicited Contact is turned in. It cannot be sold on the flea or to traders.
-- Unsolicited Contact is the only quest. Proof of Intent was folded into it. The task card is the player's read of the file. Accepting sends Janus's letter to his special comms frequency. The vanilla quest-mail modal did not open for him.
-- Objectives are Intelligence Center level 1, a 120-second craft of the Statement of Intent from one printer paper and the dossier, and planting that statement under the sofa. The craft consumes the dossier. The plant consumes the statement. No extract is required after the plant. The dossier is not a quest objective.
-- The statement uses the base-game slim diary mesh, is a normal stash item, and counts whether or not it is found in raid.
-- Turn-in is Janus reinstating the channel, giving the callsign only, calling himself a high ranking operative of Black Division, and saying he may write again.
-- Load success log: `[BLACK DIVISION: DIRECTORATE] Operative Janus, registered. PMC, identified. Knowledge base, updated.` The dossier spawn lines are debug logs.
+- Janus unlocks at level 10 when the dossier is in the stash. Loyalty 1, dollars only, no stock and no services.
+- Unsolicited Contact is the only quest. Proof of Intent was folded into it. The dossier is the unlock, not an objective.
+- Intelligence Center level 1, craft the statement, plant it under the sofa. The craft consumes the dossier. The plant consumes the statement.
+- Accepting mails Janus's letter. The vanilla quest-mail modal did not open for him.
 
 ## 0.1.0
 

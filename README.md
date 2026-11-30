@@ -17,19 +17,15 @@ Design target: SPT 4.1.6. The mod compiles against the SPT 4.1.0 NuGet packages 
 
 ## What this repository is
 
-- `docs/` — evidence, compatibility, narrative constraints, the approval register, research, assets, and the roadmap
-- `docs/source/preliminary-design.md` — the original draft, still a draft
-- `LICENSE` — All Rights Reserved, plus third-party notices
-- `CHANGELOG.md` — `major.minor.patch` history
-- `storyline-assort.md` — approved quest and branch record
-- `src/` — C# server mod. It registers Janus, Unsolicited Contact, the dossier, the statement, the craft, and the plant zone.
-- `db/` — quest, item, trader, loot, and recipe JSON consumed by WTT CommonLib.
-- `tools/Marker/` — optional client utility for recording a world point. Not loaded by the server mod.
-- `res/traders/janus.png` — Janus's portrait, served at `/files/trader/avatar/janus`.
+- `storyline-assort.md` — the shipped quest
+- `docs/04-approval-register.md` — what is decided
+- `docs/02-compatibility.md` — which mods are required
+- `db/` — quest, item, trader, loot, and recipe JSON
+- `src/` — the server mod
+- `tools/Marker/` — capture utility, not part of the campaign
+- `docs/source/preliminary-design.md` — the draft. A line there is not approved.
 
-WTT CommonLib `3.0.8` (`com.wtt.commonlib`) is a hard dependency and is referenced by the project. WTT Black Division is a required install even though this project does not use its bots or ids yet. Its 4.1.6 load is not verified, and it is not a compile reference. Manimals 1.0 Labs Office Backport is a required install for the campaign, because that room stays in use beyond Act I. It is not a compile reference. VisitAPI, the storyline backport, ISB, and Lotus stay optional and are not project references.
-
-Removing this mod from a profile that has already saved Janus, the quest, or either item has not been tested. Do not treat removal as safe.
+Dependencies, and the warning about removing the mod from a used profile, are in `docs/02-compatibility.md`.
 
 ## License
 

@@ -30,19 +30,6 @@ Whether a WTT quest condition that names a missing quest id is safe is Research 
 
 `0.2.0` adds Janus, Unsolicited Contact, the dossier, and the statement. Removing the mod from a profile that has saved them has not been tested. Do not treat removal as safe.
 
-## Combination matrix
-
-"Core" means Directorate, WTT CommonLib 3.0.8, a required WTT Black Division install, and the Manimals Labs office backport. The played slice is Unsolicited Contact. Later cells are planned, not built.
-
-| Install | Planned experience |
-|---|---|
-| Core | Full campaign and endings A, B, and C, once those endings are approved and built. WTT Black Division is installed and unused until a later row approves its bots or ids. The Manimals Labs office is required. |
-| Without the Manimals office | The campaign is not playable. Act I cannot be completed, and later quests that use that room cannot be completed. |
-| Core + story pack | Same campaign, with optional gates that observe story quest completion. Vanilla endings stay untouched. |
-| Core + ISB Aishi and/or Special Forces | Optional scenes. Ending D's split is approved and stays unavailable until reconciliation terms and author coordination are done. |
-| Core + Lotus | Optional side line only. |
-| Story pack or ISB without Directorate | Unchanged. This mod does not patch them. |
-
 ## Load order
 
 `package.json` and `ModMetadata` declare `com.wtt.commonlib` `~3.0.8`. WTT must load before Directorate registers quests and items.

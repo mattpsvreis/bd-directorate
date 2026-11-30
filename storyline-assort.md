@@ -42,7 +42,7 @@ Extracting with the dossier unlocks Janus. Accepting the quest is the contact. P
 > If it makes sense for us, we will get in contact with you.
 
 - Objectives:
-  - Construct Intelligence Center level 1. The dossier is not a quest objective. Extracting with it unlocks Janus.
+  - Construct Intelligence Center level 1.
   - Craft the Statement of Intent at Intelligence Center level 1. One printer paper and the dossier. 120 seconds. The craft consumes the dossier.
   - Plant the statement under the sofa. Zone `bd_directorate_quest1_place_statementofintent`, `placeitem`, position `-263.279, 4.285, -375.213`, scale `0.75`, map `laboratory`. Extracting after the plant is not required.
 - Statement of Intent uses the base-game slim diary, is 1×1, and is a normal stash item. Its description says the player wants a way out of Tarkov. It counts whether or not it is found in raid.

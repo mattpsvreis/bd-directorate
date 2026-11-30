@@ -1,3 +1,3 @@
 # Core
 
-Reserved for the future trader, quest registration, and progression services. Empty in the foundation. Nothing here runs.
+Trader, quest, and loot registration lives in the project root (`ContentLoad`, `ContactGate`). This folder is unused.

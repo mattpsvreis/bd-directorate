@@ -30,4 +30,4 @@ Acts are groups of trader quests: titles, descriptions, icons, and prerequisite 
 
 ## Quests
 
-No quest from the preliminary backlog is approved. A future quest spec needs all of: title, purpose, prerequisites, any story milestone, objectives, locations, evidence, dialogue, failure or alternate conditions, branch effect, rewards, dependencies, feasibility, and a test note. Implementation waits for that row to be Approved.
+Unsolicited Contact is the only approved quest, and it is in `storyline-assort.md`. A later quest spec needs title, purpose, prerequisites, objectives, locations, dialogue, branch effect, rewards, and dependencies. Implementation waits for that row to be Approved.
