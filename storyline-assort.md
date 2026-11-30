@@ -11,15 +11,17 @@ Inside each quest, record purpose, prerequisites, objectives, choices, which bra
 Proposed only beyond this quest. No later quest ids have been assigned.
 
 ```text
-Unsolicited Contact (Approved)
+Prologue
+  Unsolicited Contact (Approved)
+  one more quest, not written
 ```
 
-Extracting with the dossier unlocks Janus. Accepting the quest is the contact. Planting the statement and turning the quest in is his reply. Later acts are not attached.
+Extracting with the dossier unlocks Janus. Accepting the quest is the contact. Planting the statement and turning the quest in is his reply. The prologue is not finished. Later acts are not attached.
 
 ## Quests
 
 <details>
-<summary>Unsolicited Contact — <code>674b10c0a1b2c3d4e5f60710</code> — Prologue — Approved</summary>
+<summary>Prologue: Unsolicited Contact — <code>674b10c0a1b2c3d4e5f60710</code> — Approved</summary>
 
 - Purpose: The player finds an obsolete Black Division channel and contacts Janus. The dossier does not explain hierarchy, purpose, capabilities, or the TerraGroup relationship. Janus is surprised. The channel was abandoned, not a recruitment test. Contact is not trust.
 - Task card: the player's read of the file. It does not change after accept. Janus's letter arrives as a message on his special comms frequency. The vanilla quest-mail modal did not open for him. The turn-in window is his reply.

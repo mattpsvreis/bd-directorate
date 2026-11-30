@@ -5,7 +5,7 @@
   "674b10c0a1b2c3d4e5f60718 FirstName": "Janus",
   "674b10c0a1b2c3d4e5f60718 Location": "",
   "674b10c0a1b2c3d4e5f60718 Description": "An unknown fellow. He does not sell, buy, repair, or insure. What is he good for anyway?",
-  "674b10c0a1b2c3d4e5f60710 name": "Unsolicited Contact",
+  "674b10c0a1b2c3d4e5f60710 name": "Prologue: Unsolicited Contact",
   "674b10c0a1b2c3d4e5f60710 description": "Black Division... There's not much in these documents besides redacted names and classified correspondence. Among them are credentials for what appears to be a private communication channel.\n\nPerhaps someone is listening. Might be worth establishing contact.",
   "674b10c0a1b2c3d4e5f60710 startedMessageText": "Interesting.\n\nThis channel was decommissioned some time ago. As far as I'm concerned, everyone with knowledge of its existence is either accounted for or dead.\n\nAnd yet, here you are.\n\nI don't know who you are, how you obtained these credentials, or what you intend to accomplish by contacting us. I would suggest you refrain from discussing any of that over this channel.\n\nPrepare a written statement. Your identity, affiliations, current circumstances, and your reasons for contacting us.\n\nReturn to the office you likely acquired this channel's information from, and leave your statement underneath the sofa. Make sure it remains undisturbed.\n\nIf it makes sense for us, we will get in contact with you.",
   "674b10c0a1b2c3d4e5f60710 successMessageText": "Your statement was where it was supposed to be. Good.\n\nI'm Janus, a high ranking operative of the Black Division.\n\nI may be in contact again soon.",

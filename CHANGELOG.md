@@ -11,7 +11,7 @@ Versions follow `major.minor.patch`.
 First playable quest, played through on SPT 4.1.6 with WTT CommonLib 3.0.8. The quest text, coordinates, and gates are in `storyline-assort.md`.
 
 - Janus unlocks at level 10 when the dossier is in the stash. Loyalty 1, dollars only, no stock and no services.
-- Unsolicited Contact is the only quest. Proof of Intent was folded into it. The dossier is the unlock, not an objective.
+- The quest is titled Prologue: Unsolicited Contact. Proof of Intent was folded into it. The dossier is the unlock, not an objective. The prologue is expected to gain one more quest; it is not written.
 - Intelligence Center level 1, craft the statement, plant it under the sofa. The craft consumes the dossier. The plant consumes the statement.
 - Accepting mails Janus's letter. The vanilla quest-mail modal did not open for him.
 
