@@ -36,6 +36,9 @@ static class QuestSpawns
             "[BLACK DIVISION: DIRECTORATE] Radio placed on the Laboratory desk."),
         new("rezervbase", ContentLoad.LedgerId, ContactGate.MissingInventory, QuestStatusEnum.Started, Rule.While,
             "bd-directorate-ledger", "674b10c0a1b2c3d4e5f60733", new Vector3(-163.974f, 0.422f, 34.387f), new Vector3(0, 0, 0),
-            "[BLACK DIVISION: DIRECTORATE] Ledger placed on the Reserve desk.")
+            "[BLACK DIVISION: DIRECTORATE] Ledger placed on the Reserve desk."),
+        new("interchange", ContentLoad.CaseId, ContactGate.ProfessionalCourtesy, QuestStatusEnum.Started, Rule.While,
+            "bd-directorate-equipment-cache", "674b10c0a1b2c3d4e5f60734", new Vector3(-80.836f, 22.043f, 66.781f), new Vector3(0, 54, 0),
+            "[BLACK DIVISION: DIRECTORATE] Equipment case placed in the Interchange trunk.")
     ];
 }

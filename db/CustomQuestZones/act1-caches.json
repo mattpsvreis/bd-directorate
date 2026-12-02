@@ -1,0 +1,62 @@
+[
+  {
+    "ZoneId": "bd_directorate_quest4_visit_woods_1",
+    "ZoneName": "bd_directorate_quest4_visit_woods_1",
+    "ZoneLocation": "woods",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "281.859", "Y": "24.241", "Z": "-437.111" },
+    "Rotation": { "X": "0", "Y": "0.2284", "Z": "0", "W": "0.9736" },
+    "Scale": { "X": "2.85", "Y": "1.95", "Z": "4.75" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest4_visit_woods_2",
+    "ZoneName": "bd_directorate_quest4_visit_woods_2",
+    "ZoneLocation": "woods",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "446.709", "Y": "-13.27", "Z": "61.581" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "2.85", "Y": "1.95", "Z": "4.75" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest4_visit_customs_1",
+    "ZoneName": "bd_directorate_quest4_visit_customs_1",
+    "ZoneLocation": "bigmap",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "595.701", "Y": "0.423", "Z": "16.215" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "4.95", "Y": "2.05", "Z": "5.05" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest4_visit_customs_2",
+    "ZoneName": "bd_directorate_quest4_visit_customs_2",
+    "ZoneLocation": "bigmap",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "346.635", "Y": "2.244", "Z": "-75.251" },
+    "Rotation": { "X": "0", "Y": "0.0837", "Z": "0", "W": "0.9965" },
+    "Scale": { "X": "3.95", "Y": "2.05", "Z": "5.05" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest4_visit_shoreline_1",
+    "ZoneName": "bd_directorate_quest4_visit_shoreline_1",
+    "ZoneLocation": "shoreline",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "-502.0975", "Y": "-24.836", "Z": "247.1955" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "3.95", "Y": "2.05", "Z": "5.05" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest4_visit_shoreline_2",
+    "ZoneName": "bd_directorate_quest4_visit_shoreline_2",
+    "ZoneLocation": "shoreline",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "-599.012", "Y": "-58.707", "Z": "479.4658" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "3.95", "Y": "2.05", "Z": "5.05" }
+  }
+]

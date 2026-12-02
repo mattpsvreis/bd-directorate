@@ -2,3 +2,6 @@ bin/
 obj/
 .vs/
 *.user
+
+# Local story notes. Separate git repo, no remote. Do not force-add this path.
+/agent/

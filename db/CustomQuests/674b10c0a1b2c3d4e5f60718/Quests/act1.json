@@ -322,5 +322,376 @@
         }
       ]
     }
+  },
+  "674b10c0a1b2c3d4e5f60716": {
+    "QuestName": "Act I: Accounting for Losses",
+    "_id": "674b10c0a1b2c3d4e5f60716",
+    "traderId": "674b10c0a1b2c3d4e5f60718",
+    "type": "Completion",
+    "location": "any",
+    "image": "/files/quest/icon/quest4.png",
+    "acceptanceAndFinishingSource": "eft",
+    "arenaLocations": [],
+    "instantComplete": false,
+    "isKey": false,
+    "secretQuest": false,
+    "gameModes": [],
+    "progressSource": "eft",
+    "rankingModes": [],
+    "side": "Pmc",
+    "sideExclusive": "Pmc",
+    "description": "674b10c0a1b2c3d4e5f60716 description",
+    "startedMessageText": "674b10c0a1b2c3d4e5f60716 startedMessageText",
+    "successMessageText": "674b10c0a1b2c3d4e5f60716 successMessageText",
+    "failMessageText": "674b10c0a1b2c3d4e5f60716 failMessageText",
+    "acceptPlayerMessage": "674b10c0a1b2c3d4e5f60716 acceptPlayerMessage",
+    "declinePlayerMessage": "674b10c0a1b2c3d4e5f60716 declinePlayerMessage",
+    "completePlayerMessage": "674b10c0a1b2c3d4e5f60716 completePlayerMessage",
+    "changeQuestMessageText": "674b10c0a1b2c3d4e5f60716 changeQuestMessageText",
+    "name": "674b10c0a1b2c3d4e5f60716 name",
+    "note": "674b10c0a1b2c3d4e5f60716 note",
+    "restartable": false,
+    "canShowNotificationsInGame": true,
+    "status": 0,
+    "conditions": {
+      "AvailableForStart": [
+        {
+          "availableAfter": 0,
+          "conditionType": "Quest",
+          "dispersion": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f60781",
+          "index": 0,
+          "parentId": "",
+          "status": [4],
+          "target": "674b10c0a1b2c3d4e5f60714",
+          "visibilityConditions": []
+        }
+      ],
+      "AvailableForFinish": [
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "conditionType": "VisitPlace",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f60783",
+                "target": "bd_directorate_quest4_visit_woods_1",
+                "value": 1
+              }
+            ],
+            "id": "674b10c0a1b2c3d4e5f60784"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f60782",
+          "index": 0,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Exploration",
+          "value": 1,
+          "visibilityConditions": []
+        },
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "conditionType": "VisitPlace",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f60786",
+                "target": "bd_directorate_quest4_visit_woods_2",
+                "value": 1
+              }
+            ],
+            "id": "674b10c0a1b2c3d4e5f60787"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f60785",
+          "index": 1,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Exploration",
+          "value": 1,
+          "visibilityConditions": []
+        },
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "conditionType": "VisitPlace",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f60789",
+                "target": "bd_directorate_quest4_visit_customs_1",
+                "value": 1
+              }
+            ],
+            "id": "674b10c0a1b2c3d4e5f6078a"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f60788",
+          "index": 2,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Exploration",
+          "value": 1,
+          "visibilityConditions": []
+        },
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "conditionType": "VisitPlace",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f6078c",
+                "target": "bd_directorate_quest4_visit_customs_2",
+                "value": 1
+              }
+            ],
+            "id": "674b10c0a1b2c3d4e5f6078d"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f6078b",
+          "index": 3,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Exploration",
+          "value": 1,
+          "visibilityConditions": []
+        },
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "conditionType": "VisitPlace",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f6078f",
+                "target": "bd_directorate_quest4_visit_shoreline_1",
+                "value": 1
+              }
+            ],
+            "id": "674b10c0a1b2c3d4e5f60790"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f6078e",
+          "index": 4,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Exploration",
+          "value": 1,
+          "visibilityConditions": []
+        },
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "conditionType": "VisitPlace",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f60792",
+                "target": "bd_directorate_quest4_visit_shoreline_2",
+                "value": 1
+              }
+            ],
+            "id": "674b10c0a1b2c3d4e5f60793"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f60791",
+          "index": 5,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Exploration",
+          "value": 1,
+          "visibilityConditions": []
+        }
+      ],
+      "Fail": []
+    },
+    "rewards": {
+      "Fail": [],
+      "Started": [],
+      "Success": [
+        {
+          "availableInGameEditions": [],
+          "id": "674b10c0a1b2c3d4e5f60794",
+          "index": 0,
+          "isHidden": false,
+          "target": "674b10c0a1b2c3d4e5f60718",
+          "type": "TraderStanding",
+          "unknown": false,
+          "value": 0.05
+        }
+      ]
+    }
+  },
+  "674b10c0a1b2c3d4e5f60722": {
+    "QuestName": "Act I: Professional Courtesy",
+    "_id": "674b10c0a1b2c3d4e5f60722",
+    "traderId": "674b10c0a1b2c3d4e5f60718",
+    "type": "Completion",
+    "location": "interchange",
+    "image": "/files/quest/icon/quest5.png",
+    "acceptanceAndFinishingSource": "eft",
+    "arenaLocations": [],
+    "instantComplete": false,
+    "isKey": false,
+    "secretQuest": false,
+    "gameModes": [],
+    "progressSource": "eft",
+    "rankingModes": [],
+    "side": "Pmc",
+    "sideExclusive": "Pmc",
+    "description": "674b10c0a1b2c3d4e5f60722 description",
+    "startedMessageText": "674b10c0a1b2c3d4e5f60722 startedMessageText",
+    "successMessageText": "674b10c0a1b2c3d4e5f60722 successMessageText",
+    "failMessageText": "674b10c0a1b2c3d4e5f60722 failMessageText",
+    "acceptPlayerMessage": "674b10c0a1b2c3d4e5f60722 acceptPlayerMessage",
+    "declinePlayerMessage": "674b10c0a1b2c3d4e5f60722 declinePlayerMessage",
+    "completePlayerMessage": "674b10c0a1b2c3d4e5f60722 completePlayerMessage",
+    "changeQuestMessageText": "674b10c0a1b2c3d4e5f60722 changeQuestMessageText",
+    "name": "674b10c0a1b2c3d4e5f60722 name",
+    "note": "674b10c0a1b2c3d4e5f60722 note",
+    "restartable": false,
+    "canShowNotificationsInGame": true,
+    "status": 0,
+    "conditions": {
+      "AvailableForStart": [
+        {
+          "availableAfter": 0,
+          "conditionType": "Quest",
+          "dispersion": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f607a1",
+          "index": 0,
+          "parentId": "",
+          "status": [4],
+          "target": "674b10c0a1b2c3d4e5f60716",
+          "visibilityConditions": []
+        }
+      ],
+      "AvailableForFinish": [
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "conditionType": "VisitPlace",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f607a3",
+                "target": "bd_directorate_quest5_visit_interchange_1",
+                "value": 1
+              }
+            ],
+            "id": "674b10c0a1b2c3d4e5f607a4"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f607a2",
+          "index": 0,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Exploration",
+          "value": 1,
+          "visibilityConditions": []
+        },
+        {
+          "conditionType": "FindItem",
+          "countInRaid": false,
+          "dogtagLevel": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f607a5",
+          "index": 1,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "isEncoded": false,
+          "maxDurability": 100,
+          "minDurability": 0,
+          "onlyFoundInRaid": true,
+          "parentId": "",
+          "target": ["674b10c0a1b2c3d4e5f60705"],
+          "value": 1,
+          "visibilityConditions": []
+        },
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "conditionType": "Location",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f607a7",
+                "target": ["interchange"]
+              },
+              {
+                "conditionType": "ExitStatus",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f607a8",
+                "status": ["Survived"]
+              }
+            ],
+            "id": "674b10c0a1b2c3d4e5f607a9"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f607a6",
+          "index": 2,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Completion",
+          "value": 1,
+          "visibilityConditions": []
+        }
+      ],
+      "Fail": []
+    },
+    "rewards": {
+      "Fail": [],
+      "Started": [],
+      "Success": []
+    }
   }
 }

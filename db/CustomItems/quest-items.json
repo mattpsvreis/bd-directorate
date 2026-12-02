@@ -101,11 +101,35 @@
       "en": {
         "name": "Munitions Inventory Ledger",
         "shortName": "Munitions Inventory Ledger",
-        "description": "A ledger of munitions received and issued before the evacuation. It comes with locations to check: six supply caches across Customs, Woods, and Shoreline."
+        "description": "A ledger of munitions received and issued before the evacuation."
       }
     },
     "fleaPriceRoubles": 0,
     "handbookPriceRoubles": 0,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false
+  },
+  "674b10c0a1b2c3d4e5f60705": {
+    "itemTplToClone": "59fb042886f7746c5005a7b2",
+    "parentId": "5795f317245977243854e041",
+    "handbookParentId": "5b5f6fa186f77409407a7eb7",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "QuestItem": false,
+      "DiscardingBlock": false,
+      "CanSellOnRagfair": true,
+      "IsUnsaleable": false
+    },
+    "locales": {
+      "en": {
+        "name": "Item case",
+        "shortName": "Items",
+        "description": "A storage case for various items."
+      }
+    },
+    "fleaPriceRoubles": 1229994,
+    "handbookPriceRoubles": 1229994,
     "addtoTraders": false,
     "addtoBots": false,
     "addtoStaticLootContainers": false
