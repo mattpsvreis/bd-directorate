@@ -1,6 +1,7 @@
 {
   "laboratory Name": "The Laboratory",
   "interchange Name": "Interchange",
+  "tarkovstreets Name": "Streets of Tarkov",
   "674b10c0a1b2c3d4e5f60718 Nickname": "Janus",
   "674b10c0a1b2c3d4e5f60718 FullName": "Janus",
   "674b10c0a1b2c3d4e5f60718 FirstName": "Janus",
@@ -61,5 +62,17 @@
   "674b10c0a1b2c3d4e5f60722 completePlayerMessage": "",
   "674b10c0a1b2c3d4e5f607a2": "Locate the black Frodo hatchback, plate H756CK 78, in the Underground Parking Garage on Interchange",
   "674b10c0a1b2c3d4e5f607a5": "Retrieve the equipment from the trunk",
-  "674b10c0a1b2c3d4e5f607a6": "Survive and extract from the location"
+  "674b10c0a1b2c3d4e5f607a6": "Survive and extract from the location",
+  "674b10c0a1b2c3d4e5f60724 name": "Act I: Loose Ends",
+  "674b10c0a1b2c3d4e5f60724 description": "Hello again.\n\nI have something of particular interest I'd like you to look into.\n\nThere is an apartment in the city that belonged to a former TerraGroup employee. Among his possessions should be a documents case. I have reason to believe it contains something of considerable importance.\n\nConcordia Apartment 64. The case should be in his private office.\n\nI would advise you to come prepared. There is a possibility you may encounter resistance.\n\nOnce you find the case, contact me before proceeding any further.\n\nI'd appreciate your prompt attention to this matter, as time is of the essence.",
+  "674b10c0a1b2c3d4e5f60724 startedMessageText": "Hello again.\n\nI have something of particular interest I'd like you to look into.\n\nThere is an apartment in the city that belonged to a former TerraGroup employee. Among his possessions should be a documents case. I have reason to believe it contains something of considerable importance.\n\nConcordia Apartment 64. The case should be in his private office.\n\nI would advise you to come prepared. There is a possibility you may encounter resistance.\n\nOnce you find the case, contact me before proceeding any further.\n\nI'd appreciate your prompt attention to this matter, as time is of the essence.",
+  "674b10c0a1b2c3d4e5f60724 successMessageText": "Someone's been there already?\n\nThat's unfortunate.\n\nRead me the shipment reference on that receipt again, would you?\n\n...\n\nInteresting. Very interesting.\n\nI'll need some time to look into this. In the meantime, I believe we ought to reconsider our current arrangements. Our usual point of exchange is becoming somewhat impractical.\n\nI'll be in touch.",
+  "674b10c0a1b2c3d4e5f60724 failMessageText": "",
+  "674b10c0a1b2c3d4e5f60724 acceptPlayerMessage": "",
+  "674b10c0a1b2c3d4e5f60724 declinePlayerMessage": "",
+  "674b10c0a1b2c3d4e5f60724 completePlayerMessage": "",
+  "674b10c0a1b2c3d4e5f607b2": "Locate Concordia Apartment 64 on Streets of Tarkov",
+  "674b10c0a1b2c3d4e5f607b5": "Search Concordia Apartment 64 for the document case",
+  "674b10c0a1b2c3d4e5f607b8": "Retrieve the discarded shipping receipt",
+  "674b10c0a1b2c3d4e5f607ba": "Survive and extract from Streets of Tarkov"
 }

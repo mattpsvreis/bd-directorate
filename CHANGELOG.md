@@ -6,6 +6,14 @@ Versions follow `major.minor.patch`.
 - **Minor** — a new quest or feature that does not invalidate what a previous release already saved.
 - **Patch** — corrections and compatibility fixes that do not add a quest.
 
+## 0.7.0
+
+Act I: Loose Ends. It follows Professional Courtesy.
+
+- Two visit objectives on one map. The pickup and the extract stay hidden until the objective before them is done.
+- Quest-gated loose loot on one map. The spawn exists only while the quest is accepted.
+- Directorate Marker 0.4.0. Location is a dropdown of raid map ids.
+
 ## 0.6.1
 
 Act I: Professional Courtesy.

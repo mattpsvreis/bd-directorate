@@ -1,0 +1,33 @@
+{
+  "tarkovstreets": [
+    {
+      "locationId": "bd-directorate-receipt",
+      "probability": 1,
+      "template": {
+        "Id": "bd-directorate-receipt",
+        "IsContainer": false,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": { "x": 280.963, "y": 8.327, "z": 388.793 },
+        "Rotation": { "x": 0, "y": 0, "z": 0 },
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "IsAlwaysSpawn": true,
+        "Root": "674b10c0a1b2c3d4e5f60735",
+        "Items": [
+          {
+            "_id": "674b10c0a1b2c3d4e5f60735",
+            "_tpl": "674b10c0a1b2c3d4e5f60706",
+            "upd": { "StackObjectsCount": 1, "SpawnedInSession": true }
+          }
+        ]
+      },
+      "itemDistribution": [
+        {
+          "composedKey": { "key": "674b10c0a1b2c3d4e5f60706" },
+          "relativeProbability": 1
+        }
+      ]
+    }
+  ]
+}

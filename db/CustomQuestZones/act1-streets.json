@@ -1,0 +1,22 @@
+[
+  {
+    "ZoneId": "bd_directorate_quest6_visit_streets_1",
+    "ZoneName": "bd_directorate_quest6_visit_streets_1",
+    "ZoneLocation": "tarkovstreets",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "272.083", "Y": "7.872", "Z": "379.3615" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "1.17", "Y": "3.05", "Z": "2.15" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest6_visit_streets_2",
+    "ZoneName": "bd_directorate_quest6_visit_streets_2",
+    "ZoneLocation": "tarkovstreets",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "280.793", "Y": "7.787", "Z": "387.93" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "1.15", "Y": "3.05", "Z": "1.15" }
+  }
+]

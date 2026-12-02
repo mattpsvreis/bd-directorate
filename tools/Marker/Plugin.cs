@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace BlackDivision.Directorate.Marker;
 
-[BepInPlugin("com.bd.directorate.marker", "Directorate Marker", "0.3.0")]
+[BepInPlugin("com.bd.directorate.marker", "Directorate Marker", "0.4.0")]
 public class Plugin : BaseUnityPlugin
 {
     ConfigEntry<string> _id;
@@ -31,9 +31,27 @@ public class Plugin : BaseUnityPlugin
     void Awake()
     {
         var kinds = new AcceptableValueList<string>("placeitem", "visit", "botzonekill", "flarezone", "loot");
+        var maps = new AcceptableValueList<string>(
+            "laboratory",
+            "bigmap",
+            "factory4_day",
+            "factory4_night",
+            "Interchange",
+            "Labyrinth",
+            "Lighthouse",
+            "Private Area",
+            "RezervBase",
+            "Sandbox",
+            "Sandbox_high",
+            "Shoreline",
+            "Suburbs",
+            "TarkovStreets",
+            "Terminal",
+            "Town",
+            "Woods");
         _id = Bind("Box", "Id", "bd_marker", "Name written into the export.");
         _kind = Bind("Box", "Kind", "placeitem", "placeitem and visit are quest zones. loot is a loose-item point.", kinds);
-        _location = Bind("Box", "Location", "laboratory", "Map id written into the export.");
+        _location = Bind("Box", "Location", "laboratory", "Raid map id written into the export.", maps);
         _selected = Bind("Box", "Selected", 0, "Which box the numbers below edit. First box is 0.");
         _place = Config.Bind("Actions", "Place", new KeyboardShortcut(KeyCode.F9),
             "Create a box on the surface you are looking at. Works while F12 is closed.");

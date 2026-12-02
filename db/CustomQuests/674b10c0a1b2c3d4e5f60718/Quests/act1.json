@@ -693,5 +693,192 @@
       "Started": [],
       "Success": []
     }
+  },
+  "674b10c0a1b2c3d4e5f60724": {
+    "QuestName": "Act I: Loose Ends",
+    "_id": "674b10c0a1b2c3d4e5f60724",
+    "traderId": "674b10c0a1b2c3d4e5f60718",
+    "type": "Completion",
+    "location": "tarkovstreets",
+    "image": "/files/quest/icon/quest6.png",
+    "acceptanceAndFinishingSource": "eft",
+    "arenaLocations": [],
+    "instantComplete": false,
+    "isKey": false,
+    "secretQuest": false,
+    "gameModes": [],
+    "progressSource": "eft",
+    "rankingModes": [],
+    "side": "Pmc",
+    "sideExclusive": "Pmc",
+    "description": "674b10c0a1b2c3d4e5f60724 description",
+    "startedMessageText": "674b10c0a1b2c3d4e5f60724 startedMessageText",
+    "successMessageText": "674b10c0a1b2c3d4e5f60724 successMessageText",
+    "failMessageText": "674b10c0a1b2c3d4e5f60724 failMessageText",
+    "acceptPlayerMessage": "674b10c0a1b2c3d4e5f60724 acceptPlayerMessage",
+    "declinePlayerMessage": "674b10c0a1b2c3d4e5f60724 declinePlayerMessage",
+    "completePlayerMessage": "674b10c0a1b2c3d4e5f60724 completePlayerMessage",
+    "changeQuestMessageText": "674b10c0a1b2c3d4e5f60724 changeQuestMessageText",
+    "name": "674b10c0a1b2c3d4e5f60724 name",
+    "note": "674b10c0a1b2c3d4e5f60724 note",
+    "restartable": false,
+    "canShowNotificationsInGame": true,
+    "status": 0,
+    "conditions": {
+      "AvailableForStart": [
+        {
+          "availableAfter": 0,
+          "conditionType": "Quest",
+          "dispersion": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f607b1",
+          "index": 0,
+          "parentId": "",
+          "status": [4],
+          "target": "674b10c0a1b2c3d4e5f60722",
+          "visibilityConditions": []
+        }
+      ],
+      "AvailableForFinish": [
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "conditionType": "VisitPlace",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f607b3",
+                "target": "bd_directorate_quest6_visit_streets_1",
+                "value": 1
+              }
+            ],
+            "id": "674b10c0a1b2c3d4e5f607b4"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f607b2",
+          "index": 0,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Exploration",
+          "value": 1,
+          "visibilityConditions": []
+        },
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "conditionType": "VisitPlace",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f607b6",
+                "target": "bd_directorate_quest6_visit_streets_2",
+                "value": 1
+              }
+            ],
+            "id": "674b10c0a1b2c3d4e5f607b7"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f607b5",
+          "index": 1,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Exploration",
+          "value": 1,
+          "visibilityConditions": []
+        },
+        {
+          "conditionType": "FindItem",
+          "countInRaid": false,
+          "dogtagLevel": 0,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f607b8",
+          "index": 2,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "isEncoded": false,
+          "maxDurability": 100,
+          "minDurability": 0,
+          "onlyFoundInRaid": true,
+          "parentId": "",
+          "target": ["674b10c0a1b2c3d4e5f60706"],
+          "value": 1,
+          "visibilityConditions": [
+            {
+              "conditionType": "CompleteCondition",
+              "id": "674b10c0a1b2c3d4e5f607b9",
+              "target": "674b10c0a1b2c3d4e5f607b5"
+            }
+          ]
+        },
+        {
+          "completeInSeconds": 0,
+          "conditionType": "CounterCreator",
+          "counter": {
+            "conditions": [
+              {
+                "conditionType": "Location",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f607bb",
+                "target": ["TarkovStreets"]
+              },
+              {
+                "conditionType": "ExitStatus",
+                "dynamicLocale": false,
+                "id": "674b10c0a1b2c3d4e5f607bc",
+                "status": ["Survived"]
+              }
+            ],
+            "id": "674b10c0a1b2c3d4e5f607bd"
+          },
+          "doNotResetIfCounterCompleted": false,
+          "dynamicLocale": false,
+          "globalQuestCounterId": "",
+          "id": "674b10c0a1b2c3d4e5f607ba",
+          "index": 3,
+          "isNecessary": true,
+          "isResetOnConditionFailed": false,
+          "oneSessionOnly": false,
+          "parentId": "",
+          "type": "Completion",
+          "value": 1,
+          "visibilityConditions": [
+            {
+              "conditionType": "CompleteCondition",
+              "id": "674b10c0a1b2c3d4e5f607be",
+              "target": "674b10c0a1b2c3d4e5f607b8"
+            }
+          ]
+        }
+      ],
+      "Fail": []
+    },
+    "rewards": {
+      "Fail": [],
+      "Started": [],
+      "Success": [
+        {
+          "availableInGameEditions": [],
+          "id": "674b10c0a1b2c3d4e5f607bf",
+          "index": 0,
+          "isHidden": false,
+          "target": "674b10c0a1b2c3d4e5f60718",
+          "type": "TraderStanding",
+          "unknown": false,
+          "value": 0.05
+        }
+      ]
+    }
   }
 }

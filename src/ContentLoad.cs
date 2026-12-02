@@ -34,6 +34,7 @@ public class ContentLoad(
     public static readonly MongoId RadioId = new("674b10c0a1b2c3d4e5f60703");
     public static readonly MongoId LedgerId = new("674b10c0a1b2c3d4e5f60704");
     public static readonly MongoId CaseId = new("674b10c0a1b2c3d4e5f60705");
+    public static readonly MongoId ReceiptId = new("674b10c0a1b2c3d4e5f60706");
 
     public async Task OnLoadAsync(CancellationToken cancellationToken)
     {

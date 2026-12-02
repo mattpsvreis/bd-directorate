@@ -24,6 +24,7 @@ namespace BlackDivision.Directorate;
 /// The Lab dossier spawn stays until Unsolicited Contact is complete.
 /// The Reserve ledger spawn stays while Missing Inventory is accepted.
 /// The Interchange equipment case stays while Professional Courtesy is accepted.
+/// The Streets receipt stays while Loose Ends is accepted.
 /// Loyalty stays at 1 until level 80, 15 reputation, and 100000 USD spent.
 /// </summary>
 [Injectable(typePriority: OnLoadOrder.PostLoad)]
@@ -37,6 +38,7 @@ public class ContactGate(SaveServer saves, ProfileHelper profiles, ISptLogger<Co
     public static readonly MongoId SecureLine = new("674b10c0a1b2c3d4e5f60712");
     public static readonly MongoId MissingInventory = new("674b10c0a1b2c3d4e5f60714");
     public static readonly MongoId ProfessionalCourtesy = new("674b10c0a1b2c3d4e5f60722");
+    public static readonly MongoId LooseEnds = new("674b10c0a1b2c3d4e5f60724");
 
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
