@@ -4,7 +4,7 @@ A quest mod for SPT 4.1. It adds Janus, a Black Division contact, and an origina
 
 Janus does not run a shop. The work he offers is the mod. The early campaign is how a PMC gets his attention. The aim of the story is the relationship that follows: what Black Division is doing in Tarkov, what Janus will ask for, and what the player is willing to do about either. This version is the prologue and the opening of Act I. Later acts are not included.
 
-`0.6.0` was built for SPT 4.1.6. The project compiles against the SPT 4.1.0 packages, and the supported server range is `~4.1.0`.
+`0.6.1` was built for SPT 4.1.6. The project compiles against the SPT 4.1.0 packages, and the supported server range is `~4.1.0`.
 
 ## Install
 

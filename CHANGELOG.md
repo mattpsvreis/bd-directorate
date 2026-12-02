@@ -6,6 +6,13 @@ Versions follow `major.minor.patch`.
 - **Minor** — a new quest or feature that does not invalidate what a previous release already saved.
 - **Patch** — corrections and compatibility fixes that do not add a quest.
 
+## 0.6.1
+
+Act I: Professional Courtesy.
+
+- The task list shows the map name Interchange.
+- The survive-and-extract check uses the same map name the server records.
+
 ## 0.6.0
 
 Act I: Professional Courtesy. It follows Accounting for Losses.
