@@ -1,4 +1,11 @@
-# Someone is still listening.
+
+## Directorate {.tabset}
+
+### Overview
+
+![bdd](https://i.imgur.com/beQ0l5h.png)
+
+#### Someone is still listening.
 
 *A forgotten frequency. An unexpected response. A name that was never meant to surface.*
 
@@ -10,49 +17,41 @@ Whether they are worth uncovering is up to you.
 
 ---
 
-## About Directorate
+#### About Directorate
 
 Directorate is designed as an expansion of Tarkov's narrative universe, introducing an independent storyline that unfolds alongside the events of the base game.
 
-Rather than introducing another conventional trader, Directorate uses Janus exclusively as a point of contact throughout the campaign. He has no assortment, does not purchase equipment and offers no commercial services at this time.
+Rather than introducing another conventional trader, Directorate uses Janus exclusively as a point of contact throughout the campaign. He has **no assortment**, **does not purchase equipment** and offers **no commercial services** at this time.
 
-The campaign places an emphasis on environmental storytelling, intelligence gathering, exploration and the gradual development of a relationship between the player and their handler.
+The campaign places an emphasis on **environmental storytelling**, **intelligence gathering**, **exploration** and the gradual development of a relationship between **the Player** and **Janus**.
 
-### Features
+#### Features
 
 - An original, multi-act narrative campaign.
 - A new story-exclusive trader: **Janus**.
 - Custom quest items, intelligence documents and correspondence.
 - Handcrafted objectives across multiple locations in Tarkov.
 - Environmental storytelling grounded in Tarkov's established universe.
-- A campaign designed around player agency, branching narratives and multiple outcomes.
+- A campaign designed around **player agency**, **branching narratives** and **multiple outcomes**.
 - An independent progression path that does not replace or modify the vanilla storyline.
 
-> **Current release — v0.13.0**
+> **Current release — v0.13.0 (early access)**
 >
-> This early release includes the Prologue and Act I. Directorate is under active development, with additional acts, narrative branches and multiple endings planned for future releases.
-> {.is-info}
+> This early access release includes the Prologue and Act I. Directorate is under active development, with additional acts, narrative branches and multiple endings planned for future releases.
 
-## Getting started
-
-Janus is not available from the beginning of a playthrough.
-
-The campaign must be discovered through gameplay. Pay attention to intelligence documents, unfamiliar locations and anything that might suggest someone else is operating behind the scenes.
-
-For the intended experience, discovering the campaign without a guide is recommended.
-
-If you would rather spoil yourself, you can find quest guides in my dedicated Discord server for this mod, here: https://discord.gg/NgxRCkSYwK
+{.is-info}
 
 ---
 
-## Technical information {.tabset}
+*Not every operation ends when the shooting stops.*
 
-### Installation
+### Compatibility
 
-Directorate consists of a server-side mod and a required client-side plugin.
+Directorate is designed to coexist with other trader and quest mods/expansions without modifying their content or progression.
 
-1. Install all required dependencies listed in the Requirements tab.
-2. Download the provided release .zip
+> Directorate does not replace vanilla quests, alter the main storyline or interfere with its endings.
+
+{.is-success}
 
 ### Requirements
 
@@ -65,6 +64,14 @@ Directorate consists of a server-side mod and a required client-side plugin.
 
 Directorate was compiled and tested on SPT 4.1.6.
 
+### Installation
+
+Directorate consists of a server-side mod and a required client-side plugin.
+
+1. Install all required dependencies listed in the Requirements tab.
+2. Download the provided release `.zip`.
+3. Extract its contents into your SPT installation directory.
+
 ### Future Requirements/Highly Recommended
 
 | Dependency | Version | Purpose |
@@ -74,12 +81,15 @@ Directorate was compiled and tested on SPT 4.1.6.
 | Aishi / ISB | TBA | Future custom questlines, interaction with ISB enemies |
 | Lotus | TBA | Future custom questlines |
 
-### Compatibility
+### Getting started
 
-Directorate is designed to coexist with other trader and quest mods/expansions without modifying their content or progression.
+Janus is not available from the beginning of a playthrough.
 
-> Directorate does not replace vanilla quests, alter the main storyline or interfere with its endings.
-> {.is-success}
+The campaign must be discovered through gameplay. Pay attention to intelligence documents, unfamiliar locations and anything that might suggest someone else is operating behind the scenes.
+
+For the intended experience, discovering the campaign without a guide is recommended.
+
+If you would rather spoil yourself, you can find quest guides in my dedicated Discord server for this mod, here: https://discord.gg/NgxRCkSYwK
 
 ### FAQ
 
@@ -103,29 +113,30 @@ No. Directorate is being released incrementally. Future updates will expand the 
 
 No. Directorate follows an independent narrative and progression path.
 
-{.endtabset}
+### Credits & License
 
-> **Early development**
->
-> Directorate is an ongoing project. Quest objectives, balancing, rewards and other campaign elements may change throughout development. Back up your profile before updating or removing the mod.  
-> {.is-warning}
-
----
-
-## Credits
+#### Credits
 
 **Dark** — Concept, development, narrative and campaign design.
 
 Special thanks to the WTT team and the wider SPT modding community for the tools, frameworks and content that make projects like Directorate possible.
 
-Super special thanks to Sam (creator of ISB) for both inspiring me to create this mod/storyline and also providing me with a bunch of answers to a myriad of questions to get this to work, pointing me at the right tools and giving me proper guidance as to how to get the ball rolling. Huge thanks. You guys should check his ISB/Aishi mod pair, they act like a much needed high quality DLC to SPT as a hole.
+Super special thanks to Sam (creator of ISB) for both inspiring me to create this mod/storyline and also providing me with a bunch of answers to a myriad of questions to get this to work, pointing me at the right tools and giving me proper guidance as to how to get the ball rolling. Huge thanks. You guys should check his ISB/Aishi mod pair, they act like a much needed high quality DLC to SPT as a whole.
 
-## License
+---
+
+#### License
 
 Black Division: Directorate is distributed under an **All Rights Reserved** license. Refer to the accompanying `LICENSE` file for details.
 
 Third-party assets, dependencies, and intellectual property remain the property of their respective owners.
 
----
+{.endtabset}
 
-*Not every operation ends when the shooting stops.*
+> **Early development**
+>
+> Directorate is an ongoing project. Quest objectives, balancing, rewards and other campaign elements may change throughout development. Back up your profile before updating or removing the mod.
+>
+> Report any issues/bugs you may find to the `bug-reports` section found in this Discord server: https://discord.gg/NgxRCkSYwK
+
+{.is-warning}
