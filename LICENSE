@@ -9,45 +9,6 @@ This statement does not grant any rights to the third-party works below, and it 
 
 ## Third-party notices
 
-Do not copy their quests, dialogue, models, textures, sounds, or databases into this repository unless that project's license allows it and the copy is recorded here.
+Third-party assets, dependencies, and intellectual property remain the property of their respective owners. The works this mod uses, and the rights that apply to each, are listed in `THIRD-PARTY.md`.
 
-Escape from Tarkov, by Battlestate Games
-  Target game. SPT runs it. Story, items, and Black Division depictions in the game are theirs.
-  Not redistributed here. Not affiliated with Battlestate Games.
-
-SPT (Single Player Tarkov)
-  This server mod is compiled against the SPT 4.1.0 NuGet packages SPTarkov.Server.Core, SPTarkov.DI, SPTarkov.Common, and SPTarkov.Reflection.
-  Those packages are not bundled in this repository (PrivateAssets / ExcludeAssets=runtime).
-  They remain under SPT's own license. This mod is not an SPT release.
-
-WTT CommonLib
-  Intended future quest and item library. Not a package reference in 0.1.0.
-  Their repository license applies. Confirm the exact build before depending on it.
-
-WTT Content Backport
-  Possible future item data. Not referenced in 0.1.0.
-  Their repository license applies.
-
-VisitAPI, by TricolourSky
-  Read locally to learn how the 1.x story UI works. Not a compile reference.
-  Their license applies.
-
-EFT storyline backport, by TricolourSky
-  Read locally as an unfinished VisitAPI content pack. Its own tools are MIT.
-  The packed story text, images, models, and voice are from Escape from Tarkov.
-  Do not vendor that pack.
-
-WTT Black Division [REDACTED], by TacticalToaster and contributors
-  Optional future integration. The Forge page listed the mod as MIT on 2026-11-29.
-  Not referenced in 0.1.0.
-  Their license applies. Bot data and assets still need a per-asset check before any reuse.
-
-ISB Aishi and ISB Special Forces, by Sam C-137
-  Optional future integration. Characters and quests stay theirs.
-  Their license applies. This file does not grant it.
-
-Lotus
-  Optional future side line. Not inspected.
-  Their license applies.
-
-If a later version vendors or links any of these, add the version, the files taken, and the license text that applied.
+Do not copy their quests, dialogue, models, textures, sounds, or databases into this repository unless that project's license allows it and the copy is recorded in `THIRD-PARTY.md`.

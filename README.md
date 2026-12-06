@@ -129,7 +129,7 @@ Super special thanks to Sam (creator of ISB) for both inspiring me to create thi
 
 Black Division: Directorate is distributed under an **All Rights Reserved** license. Refer to the accompanying `LICENSE` file for details.
 
-Third-party assets, dependencies, and intellectual property remain the property of their respective owners.
+Third-party assets, dependencies, and intellectual property remain the property of their respective owners, described in the THIRD-PARTY.md.
 
 {.endtabset}
 
