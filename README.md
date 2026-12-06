@@ -119,7 +119,7 @@ No. Directorate follows an independent narrative and progression path.
 
 **Dark** — Concept, development, narrative and campaign design.
 
-Special thanks to the WTT team and the wider SPT modding community for the tools, frameworks and content that make projects like Directorate possible.
+Special thanks to the WTT team and the wider SPT modding community for the tools and frameworks that make projects like Directorate possible.
 
 Super special thanks to Sam (creator of ISB) for both inspiring me to create this mod/storyline and also providing me with a bunch of answers to a myriad of questions to get this to work, pointing me at the right tools and giving me proper guidance as to how to get the ball rolling. Huge thanks. You guys should check his ISB/Aishi mod pair, they act like a much needed high quality DLC to SPT as a whole.
 
