@@ -1,5 +1,5 @@
 Black Division: Directorate
-Copyright (c) 2026 the copyright holder of this repository.
+Copyright (c) 2026 Dark.
 
 All Rights Reserved.
 
