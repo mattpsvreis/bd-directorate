@@ -5,13 +5,18 @@ using System.IO;
 using System.Text;
 using BepInEx;
 using BepInEx.Configuration;
+using BepInEx.Logging;
+using HarmonyLib;
 using UnityEngine;
 
 namespace BlackDivision.Directorate.Marker;
 
-[BepInPlugin("com.bd.directorate.marker", "Directorate Marker", "0.4.0")]
+[BepInPlugin("com.bd.directorate.marker", "Directorate Marker", "0.5.2")]
+[BepInDependency("com.wtt.commonlib")]
 public class Plugin : BaseUnityPlugin
 {
+    public static ManualLogSource Log;
+
     ConfigEntry<string> _id;
     ConfigEntry<string> _kind;
     ConfigEntry<string> _location;
@@ -26,10 +31,13 @@ public class Plugin : BaseUnityPlugin
 
     readonly List<Box> _boxes = new List<Box>();
     bool _silence;
-    string _file;
+    string _captureFile;
+    string _captureCopy;
 
     void Awake()
     {
+        Log = Logger;
+        new Harmony("com.bd.directorate.marker").PatchAll(typeof(Plugin).Assembly);
         var kinds = new AcceptableValueList<string>("placeitem", "visit", "botzonekill", "flarezone", "loot");
         var maps = new AcceptableValueList<string>(
             "laboratory",
@@ -51,7 +59,7 @@ public class Plugin : BaseUnityPlugin
             "Woods");
         _id = Bind("Box", "Id", "bd_marker", "Name written into the export.");
         _kind = Bind("Box", "Kind", "placeitem", "placeitem and visit are quest zones. loot is a loose-item point.", kinds);
-        _location = Bind("Box", "Location", "laboratory", "Raid map id written into the export.", maps);
+        _location = Bind("Box", "Location", "laboratory", "Raid map id written into the export. Sandbox and Sandbox_high are Ground Zero. Sandbox_high is the one above level 20.", maps);
         _selected = Bind("Box", "Selected", 0, "Which box the numbers below edit. First box is 0.");
         _place = Config.Bind("Actions", "Place", new KeyboardShortcut(KeyCode.F9),
             "Create a box on the surface you are looking at. Works while F12 is closed.");
@@ -83,9 +91,13 @@ public class Plugin : BaseUnityPlugin
         Hook(_sz);
         _selected.SettingChanged += (_, __) => { if (!_silence) Show(Index()); };
 
-        _file = Path.Combine(Paths.PluginPath, "DirectorateMarker", "capture.json");
-        Directory.CreateDirectory(Path.GetDirectoryName(_file));
-        Logger.LogInfo("Directorate Marker ready. F9 places a box. Change the key under Actions.");
+        var markerFolder = Path.Combine(BepInEx.Paths.PluginPath, "DirectorateMarker");
+        Directory.CreateDirectory(markerFolder);
+        _captureFile = Path.Combine(markerFolder, "capture.json");
+        var pluginFolder = Path.GetDirectoryName(Info.Location);
+        Directory.CreateDirectory(pluginFolder);
+        _captureCopy = Path.Combine(pluginFolder, "capture.json");
+        Logger.LogInfo("Directorate ready. F9 places a box. Export writes " + _captureFile);
     }
 
     void Update()
@@ -183,11 +195,32 @@ public class Plugin : BaseUnityPlugin
 
     void Export()
     {
+        try
+        {
+            if (_boxes.Count == 0)
+            {
+                Logger.LogWarning("No boxes to export.");
+                return;
+            }
+
+            var text = ZoneText(_boxes);
+            File.WriteAllText(_captureFile, text);
+            File.WriteAllText(_captureCopy, text);
+            Logger.LogInfo("Wrote " + _boxes.Count + " zones to " + _captureFile);
+        }
+        catch (Exception e)
+        {
+            Logger.LogError("Export failed. " + e);
+        }
+    }
+
+    static string ZoneText(List<Box> boxes)
+    {
         var text = new StringBuilder();
         text.AppendLine("[");
-        for (var i = 0; i < _boxes.Count; i++)
+        for (var i = 0; i < boxes.Count; i++)
         {
-            var box = _boxes[i];
+            var box = boxes[i];
             var rotation = Quaternion.Euler(box.Euler);
             text.AppendLine("  {");
             Line(text, "ZoneId", box.Id, true);
@@ -200,11 +233,10 @@ public class Plugin : BaseUnityPlugin
             text.AppendLine("    \"Euler\": { \"X\": \"" + Num(box.Euler.x) + "\", \"Y\": \"" + Num(box.Euler.y) + "\", \"Z\": \"" + Num(box.Euler.z) + "\" },");
             text.AppendLine("    \"Scale\": { \"X\": \"" + Num(box.Scale.x) + "\", \"Y\": \"" + Num(box.Scale.y) + "\", \"Z\": \"" + Num(box.Scale.z) + "\" }");
             text.Append("  }");
-            text.AppendLine(i == _boxes.Count - 1 ? "" : ",");
+            text.AppendLine(i == boxes.Count - 1 ? "" : ",");
         }
         text.AppendLine("]");
-        File.WriteAllText(_file, text.ToString());
-        Logger.LogInfo("Wrote " + _boxes.Count + " boxes to " + _file);
+        return text.ToString();
     }
 
     void Spawn(Box box)

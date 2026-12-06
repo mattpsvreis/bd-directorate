@@ -1,3 +1,3 @@
 # Campaign
 
-Quest data is in `db/`. This folder is unused.
+Quest data is in `db/`. Transfer interactions are in `db/interactions/`. The Act I ending and the two Act II doors are in `STORYLINE.md`.

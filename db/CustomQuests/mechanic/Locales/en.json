@@ -1,0 +1,15 @@
+{
+  "674b10c0a1b2c3d4e5f6072e name": "A Small Favor",
+  "674b10c0a1b2c3d4e5f6072e description": "'Nemesis'? That's an interesting name to bring up.\n\nWhat business do you have with them, I wonder?\n\nActually, never mind. Probably better that I don't know.\n\nI can ask around, but these things take time. In the meantime, I'm running short on some maintenance supplies for the workshop.\n\nI've put together a list of what I need. I'll see what I can find out while you're at it.",
+  "674b10c0a1b2c3d4e5f6072e startedMessageText": "'Nemesis'? That's an interesting name to bring up.\n\nWhat business do you have with them, I wonder?\n\nActually, never mind. Probably better that I don't know.\n\nI can ask around, but these things take time. In the meantime, I'm running short on some maintenance supplies for the workshop.\n\nI've put together a list of what I need. I'll see what I can find out while you're at it.",
+  "674b10c0a1b2c3d4e5f6072e successMessageText": "That should keep me going for a while. Thanks.\n\nAs for your inquiry, 'Nemesis' is alive and well. You have my word on that.\n\nI'm afraid that's all I can tell you at present.\n\nA word of advice, though. Be careful whose affairs you involve yourself in. People like 'Nemesis' have considerable means at their disposal.\n\nWhatever led you to ask about them, I hope you know what you're getting yourself into.",
+  "674b10c0a1b2c3d4e5f6072e failMessageText": "",
+  "674b10c0a1b2c3d4e5f6072e acceptPlayerMessage": "",
+  "674b10c0a1b2c3d4e5f6072e declinePlayerMessage": "",
+  "674b10c0a1b2c3d4e5f6072e completePlayerMessage": "",
+  "674b10c0a1b2c3d4e5f60912": "Hand over 3 Weapon parts",
+  "674b10c0a1b2c3d4e5f60913": "Hand over a screwdriver",
+  "674b10c0a1b2c3d4e5f60914": "Hand over 2 Metal spare parts",
+  "674b10c0a1b2c3d4e5f60915": "Hand over 2 cans of WD-40 (400ml)",
+  "674b10c0a1b2c3d4e5f60916": "Hand over a FireKlean gun lube"
+}

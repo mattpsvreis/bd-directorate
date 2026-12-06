@@ -6,6 +6,62 @@ Versions follow `major.minor.patch`.
 - **Minor** — a new quest or feature that does not invalidate what a previous release already saved.
 - **Patch** — corrections and compatibility fixes that do not add a quest.
 
+## 0.13.0
+
+Act I: Beyond Obligation, and Fence's A Question of Trust. Accepting Janus's task offers Fence's and gives an empty data storage device.
+
+- The terminal is a reusable transfer. A config entry names the map, the zone, the action label, the duration, the item it consumes, and the item it creates. The hold has to finish. Stopping early leaves the original item alone.
+- The filled device is the turn-in for both tasks. Completing one fails the other. Dying, or losing a device, does not.
+- A lost empty device is replaced by Janus while Beyond Obligation is still accepted, and only when neither device is already held.
+- The terminal is on Ground Zero. The duration and the rewards are not final.
+- The transfer client is installed with Directorate, in `BepInEx/plugins/BD-Directorate`. The quest, the items, and the objective live in the transfer config. The marker only captures the zone.
+
+## 0.12.0
+
+Act I: A Way Out. It follows A Personal Matter.
+
+- Four visit objectives on Shoreline: the pier terminal, the pier storage, Scav Island, and the coast by the railway bridge.
+- No pickup, no extract, and no turn-in.
+- It pays 12000 experience and 0.05 reputation.
+
+## 0.11.1
+
+Janus tasks after the prologue pay experience and 0.05 reputation. The amount of experience follows the work, from 5000 to 15000. A Small Favor pays 6000 experience, 0.02 Mechanic reputation, and 180000 roubles.
+
+## 0.11.0
+
+Act I: A Personal Matter. It follows Second Opinion.
+
+- Accepting it offers Mechanic the task A Small Favor.
+- A Small Favor is five hand-ins of ordinary items. Found in raid is not required.
+- Janus's objective completes when A Small Favor is complete.
+
+## 0.10.0
+
+Act I: Second Opinion. It follows Radio Silence.
+
+- Three visit objectives on The Laboratory: the containment area, the reported storage, and the reported destruction site.
+- No pickup and no turn-in. The extract is required.
+- All four objectives are shown when the task is accepted.
+
+## 0.9.0
+
+Act I: Radio Silence. It follows Information Asymmetry.
+
+- Two visit objectives on Lighthouse, at the chalet.
+- Quest-gated loose loot on Lighthouse, at the communications-equipment marker. The spawn exists only while the quest is accepted.
+- The drive is turned in from the task list.
+- Each objective after the first stays hidden until the one before it is done.
+
+## 0.8.0
+
+Act I: Information Asymmetry. It follows Loose Ends.
+
+- One visit objective on Interchange, the office near IOWAH and IDEA.
+- Quest-gated loose loot on Interchange, the transfer order in that office. The spawn exists only while the quest is accepted.
+- The records are turned in from the task list. There is no plant location.
+- The pickup, the extract, and the turn-in stay hidden until the objective before them is done.
+
 ## 0.7.0
 
 Act I: Loose Ends. It follows Professional Courtesy.

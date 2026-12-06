@@ -4,7 +4,7 @@
     <LangVersion>latest</LangVersion>
     <AssemblyName>DirectorateMarker</AssemblyName>
     <RootNamespace>BlackDivision.Directorate.Marker</RootNamespace>
-    <Version>0.1.0</Version>
+    <Version>0.5.2</Version>
     <Nullable>disable</Nullable>
     <EftDir Condition="'$(EftDir)' == ''">D:\SPT</EftDir>
     <Managed>$(EftDir)\EscapeFromTarkov_Data\Managed</Managed>
@@ -12,6 +12,12 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="BepInEx" HintPath="$(EftDir)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(EftDir)\BepInEx\core\0Harmony.dll" Private="false" />
+    <Reference Include="spt-common" HintPath="$(EftDir)\BepInEx\plugins\spt\spt-common.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(Managed)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="Comfort" HintPath="$(Managed)\Comfort.dll" Private="false" />
+    <Reference Include="Newtonsoft.Json" HintPath="$(Managed)\Newtonsoft.Json.dll" Private="false" />
+    <Reference Include="Sirenix.Serialization" HintPath="$(Managed)\Sirenix.Serialization.dll" Private="false" />
     <Reference Include="UnityEngine" HintPath="$(Managed)\UnityEngine.dll" Private="false" />
     <Reference Include="UnityEngine.CoreModule" HintPath="$(Managed)\UnityEngine.CoreModule.dll" Private="false" />
     <Reference Include="UnityEngine.IMGUIModule" HintPath="$(Managed)\UnityEngine.IMGUIModule.dll" Private="false" />
@@ -19,6 +25,6 @@
     <Reference Include="UnityEngine.InputLegacyModule" HintPath="$(Managed)\UnityEngine.InputLegacyModule.dll" Private="false" />
   </ItemGroup>
   <Target Name="Deploy" AfterTargets="Build" Condition="Exists('$(EftDir)\BepInEx\plugins')">
-    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(EftDir)\BepInEx\plugins\DirectorateMarker" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(EftDir)\BepInEx\plugins\BD-Directorate" />
   </Target>
 </Project>

@@ -1,0 +1,22 @@
+[
+  {
+    "ZoneId": "bd_directorate_quest8_visit_lighthouse_1",
+    "ZoneName": "bd_directorate_quest8_visit_lighthouse_1",
+    "ZoneLocation": "lighthouse",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "-120.4269", "Y": "42.259", "Z": "93.0342" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "7.26", "Y": "4.85", "Z": "7.45" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest8_visit_lighthouse_2",
+    "ZoneName": "bd_directorate_quest8_visit_lighthouse_2",
+    "ZoneLocation": "lighthouse",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "-117.0745", "Y": "41.3203", "Z": "89.9871" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "2.26", "Y": "2.85", "Z": "1.45" }
+  }
+]

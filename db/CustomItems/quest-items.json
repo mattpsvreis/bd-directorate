@@ -42,7 +42,7 @@
     "locales": {
       "en": {
         "name": "Statement of Intent",
-        "shortName": "Statement",
+        "shortName": "Statement of Intent",
         "description": "A written account of who you are, who you work with, and why you opened a dead channel. You want a way out of Tarkov."
       }
     },
@@ -124,7 +124,7 @@
     "locales": {
       "en": {
         "name": "Item case",
-        "shortName": "Items",
+        "shortName": "Item case",
         "description": "A storage case for various items."
       }
     },
@@ -153,6 +153,110 @@
         "name": "Note with Shipping Information",
         "shortName": "Note with Shipping Information",
         "description": "A handwritten note about a shipment of research material that passed through Interchange. A reference is written on it."
+      }
+    },
+    "fleaPriceRoubles": 0,
+    "handbookPriceRoubles": 0,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false
+  },
+  "674b10c0a1b2c3d4e5f60707": {
+    "itemTplToClone": "6389c8c5dbfd5e4b95197e6b",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5b47574386f77428ca22b341",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "BackgroundColor": "violet",
+      "QuestItem": true,
+      "DiscardingBlock": true,
+      "CanSellOnRagfair": false,
+      "IsUnsaleable": true,
+      "IsSecretExitRequirement": false
+    },
+    "locales": {
+      "en": {
+        "name": "Logistics Transfer Order",
+        "shortName": "Logistics Transfer Order",
+        "description": "A transfer order for consignment EXP-01. The form is headed Project VESPER. Almost every line under that is blacked out.\n\nConsignee: [REDACTED]\nCargo: [REDACTED]\nAuthorization: [REDACTED]\nDisposition: [REDACTED]\n\nWhat remains is a dispatch through a distribution facility at Interchange, and an empty line where a receipt should have been signed."
+      }
+    },
+    "fleaPriceRoubles": 0,
+    "handbookPriceRoubles": 0,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false
+  },
+  "674b10c0a1b2c3d4e5f60708": {
+    "itemTplToClone": "590c621186f774138d11ea29",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5b47574386f77428ca22b341",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "BackgroundColor": "violet",
+      "QuestItem": true,
+      "DiscardingBlock": true,
+      "CanSellOnRagfair": false,
+      "IsUnsaleable": true,
+      "IsSecretExitRequirement": false
+    },
+    "locales": {
+      "en": {
+        "name": "Information Flash Drive",
+        "shortName": "Information Flash Drive",
+        "description": "A secure flash drive. TerraGroup is stamped into the casing, and a second mark has been cut in beside it: Black Division. The volume is encrypted. There is nothing on it you can read."
+      }
+    },
+    "fleaPriceRoubles": 0,
+    "handbookPriceRoubles": 0,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false
+  },
+  "674b10c0a1b2c3d4e5f60709": {
+    "itemTplToClone": "62a0a16d0b9d3c46de5b6e97",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5b47574386f77428ca22b341",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "BackgroundColor": "violet",
+      "QuestItem": true,
+      "DiscardingBlock": true,
+      "CanSellOnRagfair": false,
+      "IsUnsaleable": true,
+      "IsSecretExitRequirement": false
+    },
+    "locales": {
+      "en": {
+        "name": "Data Storage Device",
+        "shortName": "Data Storage Device",
+        "description": "A data storage device with nothing written to it. Janus provided it for a terminal he can no longer reach through his own channels."
+      }
+    },
+    "fleaPriceRoubles": 0,
+    "handbookPriceRoubles": 0,
+    "addtoTraders": false,
+    "addtoBots": false,
+    "addtoStaticLootContainers": false
+  },
+  "674b10c0a1b2c3d4e5f6070a": {
+    "itemTplToClone": "62a0a16d0b9d3c46de5b6e97",
+    "parentId": "5448ecbe4bdc2d60728b4568",
+    "handbookParentId": "5b47574386f77428ca22b341",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "BackgroundColor": "violet",
+      "QuestItem": true,
+      "DiscardingBlock": true,
+      "CanSellOnRagfair": false,
+      "IsUnsaleable": true,
+      "IsSecretExitRequirement": false
+    },
+    "locales": {
+      "en": {
+        "name": "Data Storage Device with Restricted Intelligence",
+        "shortName": "Data Storage Device with Restricted Intelligence",
+        "description": "The storage device Janus provided, written from a Black Division terminal. The records on it are the ones he asked for."
       }
     },
     "fleaPriceRoubles": 0,

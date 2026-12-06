@@ -1,0 +1,32 @@
+[
+  {
+    "ZoneId": "bd_directorate_quest9_visit_laboratory_1",
+    "ZoneName": "bd_directorate_quest9_visit_laboratory_1",
+    "ZoneLocation": "laboratory",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "-170.565", "Y": "2.255", "Z": "-367.296" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "4.26", "Y": "4.85", "Z": "2.45" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest9_visit_laboratory_2",
+    "ZoneName": "bd_directorate_quest9_visit_laboratory_2",
+    "ZoneLocation": "laboratory",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "-161.114", "Y": "1.367", "Z": "-373.813" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "12.26", "Y": "2.85", "Z": "4.55" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest9_visit_laboratory_3",
+    "ZoneName": "bd_directorate_quest9_visit_laboratory_3",
+    "ZoneLocation": "laboratory",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "-182.22", "Y": "1.618", "Z": "-320.334" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "4.56", "Y": "2.85", "Z": "3.85" }
+  }
+]

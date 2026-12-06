@@ -8,5 +8,15 @@
     "Position": { "X": "-80.836", "Y": "22.043", "Z": "66.781" },
     "Rotation": { "X": "0", "Y": "0.454", "Z": "0", "W": "0.891" },
     "Scale": { "X": "4.35", "Y": "1.45", "Z": "3.35" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest7_visit_interchange_1",
+    "ZoneName": "bd_directorate_quest7_visit_interchange_1",
+    "ZoneLocation": "interchange",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "-71.66", "Y": "28.848", "Z": "-155.137" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "16.27", "Y": "3.55", "Z": "14.45" }
   }
 ]

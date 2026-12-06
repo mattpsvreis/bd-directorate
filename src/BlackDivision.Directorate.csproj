@@ -5,7 +5,7 @@
     <LangVersion>latest</LangVersion>
     <AssemblyName>BlackDivision.Directorate</AssemblyName>
     <RootNamespace>BlackDivision.Directorate</RootNamespace>
-    <Version>0.7.0</Version>
+    <Version>0.13.0</Version>
     <EnableDynamicLoading>true</EnableDynamicLoading>
     <Nullable>enable</Nullable>
   </PropertyGroup>
@@ -22,6 +22,10 @@
   <ItemGroup>
     <Content Include="..\db\**\*" Link="db\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
+
+  <Target Name="PackageClient" AfterTargets="Build" Condition="Exists('D:\SPT\BepInEx\plugins')">
+    <MSBuild Projects="$(MSBuildThisFileDirectory)..\tools\Marker\DirectorateMarker.csproj" Properties="Configuration=$(Configuration)" />
+  </Target>
 
   <Target Name="Deploy" AfterTargets="Build" Condition="Exists('D:\SPT\SPT_Runtime\user\mods')">
     <ItemGroup>

@@ -717,6 +717,35 @@
           "relativeProbability": 1
         }
       ]
+    },
+    {
+      "locationId": "bd-directorate-transfer-order",
+      "probability": 1,
+      "template": {
+        "Id": "bd-directorate-transfer-order",
+        "IsContainer": false,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": { "x": -63.806, "y": 27.973, "z": -161.339 },
+        "Rotation": { "x": 0, "y": 0, "z": 0 },
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "IsAlwaysSpawn": true,
+        "Root": "674b10c0a1b2c3d4e5f60736",
+        "Items": [
+          {
+            "_id": "674b10c0a1b2c3d4e5f60736",
+            "_tpl": "674b10c0a1b2c3d4e5f60707",
+            "upd": { "StackObjectsCount": 1, "SpawnedInSession": true }
+          }
+        ]
+      },
+      "itemDistribution": [
+        {
+          "composedKey": { "key": "674b10c0a1b2c3d4e5f60707" },
+          "relativeProbability": 1
+        }
+      ]
     }
   ]
 }

@@ -42,6 +42,12 @@ static class QuestSpawns
             "[BLACK DIVISION: DIRECTORATE] Equipment case placed in the Interchange trunk."),
         new("tarkovstreets", ContentLoad.ReceiptId, ContactGate.LooseEnds, QuestStatusEnum.Started, Rule.While,
             "bd-directorate-receipt", "674b10c0a1b2c3d4e5f60735", new Vector3(280.963f, 8.327f, 388.793f), new Vector3(0, 0, 0),
-            "[BLACK DIVISION: DIRECTORATE] Receipt placed in Concordia Apartment 64.")
+            "[BLACK DIVISION: DIRECTORATE] Receipt placed in Concordia Apartment 64."),
+        new("interchange", ContentLoad.TransferOrderId, ContactGate.InformationAsymmetry, QuestStatusEnum.Started, Rule.While,
+            "bd-directorate-transfer-order", "674b10c0a1b2c3d4e5f60736", new Vector3(-63.806f, 27.973f, -161.339f), new Vector3(0, 0, 0),
+            "[BLACK DIVISION: DIRECTORATE] Transfer order placed in the Interchange office."),
+        new("lighthouse", ContentLoad.FlashDriveId, ContactGate.RadioSilence, QuestStatusEnum.Started, Rule.While,
+            "bd-directorate-flash-drive", "674b10c0a1b2c3d4e5f60737", new Vector3(-116.513f, 40.761f, 89.636f), new Vector3(0, 0, 0),
+            "[BLACK DIVISION: DIRECTORATE] Flash drive placed at the Lighthouse chalet.")
     ];
 }
