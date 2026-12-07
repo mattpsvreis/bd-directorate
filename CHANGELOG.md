@@ -6,6 +6,14 @@ Versions follow `major.minor.patch`.
 - **Minor** — a new quest or feature that does not invalidate what a previous release already saved.
 - **Patch** — corrections and compatibility fixes that do not add a quest.
 
+## 0.14.0
+
+Act I finale achievements. Turning Beyond Obligation in grants Confidant. Turning A Question of Trust in grants Estrangement. The other is not granted.
+
+- Both stay hidden until the turn-in. The achievement is the success reward of that quest.
+- A profile that already finished the quest receives the achievement the next time the server loads.
+- A later act finale uses the same shape.
+
 ## 0.13.0
 
 Act I: Beyond Obligation, and Fence's A Question of Trust. Accepting Janus's task offers Fence's and gives an empty data storage device.

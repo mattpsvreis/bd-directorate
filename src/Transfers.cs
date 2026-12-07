@@ -48,7 +48,7 @@ public sealed class TransferPoint
     public float W { get; set; }
 }
 
-[Injectable(typePriority: OnLoadOrder.PostLoad)]
+[Injectable(InjectionType.Singleton, typePriority: OnLoadOrder.PostLoad)]
 public class TransferCatalog(JsonUtil json, ISptLogger<TransferCatalog> log) : IOnLoad
 {
     public IReadOnlyList<TransferEntry> Entries { get; private set; } = [];
@@ -95,14 +95,14 @@ public class InteractionRouter : StaticRouter
 
 /// <summary>
 /// A lost empty drive is replaced once, and only while Beyond Obligation is still accepted
-/// and the profile has neither drive. The transfer objective follows the filled drive:
+/// and the profile has neither drive. The transfer line follows the filled drive:
 /// losing it clears the objective, extracting with it restores the objective.
 /// </summary>
 [Injectable(typePriority: OnLoadOrder.PostLoad)]
 public class DriveReplacement(SaveServer saves, MailSendService mail, ISptLogger<DriveReplacement> log) : IOnLoad
 {
     public const string BeyondObligationId = "674b10c0a1b2c3d4e5f60738";
-    public const string TransferConditionId = "674b10c0a1b2c3d4e5f60954";
+    public const string TransferConditionId = "674b10c0a1b2c3d4e5f60955";
     public static readonly MongoId EmptyDriveId = new("674b10c0a1b2c3d4e5f60709");
     public static readonly MongoId FilledDriveId = new("674b10c0a1b2c3d4e5f6070a");
 

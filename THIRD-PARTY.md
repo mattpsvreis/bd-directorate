@@ -60,7 +60,7 @@ SPT's CC BY-NC-SA 4.0 license requires attribution, limits the licensed material
 
 ## Client plugin
 
-`tools/Marker` builds `DirectorateMarker.dll`. It is the transfer client installed to `BepInEx/plugins/BD-Directorate`. Its project references the libraries below with `Private=false`. The plugin does not ship them. They stay in the SPT and game install it is compiled against.
+`tools/Marker` builds `BlackDivision.Directorate.dll`. It is the transfer client installed to `BepInEx/plugins/BD-Directorate`. Its project references the libraries below with `Private=false`. The plugin does not ship them. They stay in the SPT and game install it is compiled against.
 
 | Library | Rights |
 | --- | --- |

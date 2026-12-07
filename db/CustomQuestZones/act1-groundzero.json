@@ -1,0 +1,42 @@
+[
+  {
+    "ZoneId": "bd_directorate_quest12_visit_1",
+    "ZoneName": "bd_directorate_quest12_visit_1",
+    "ZoneLocation": "Sandbox_high",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "-11.605", "Y": "30.95", "Z": "48.056" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "1.46", "Y": "3.05", "Z": "1.15" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest12_transfer_1",
+    "ZoneName": "bd_directorate_quest12_transfer_1",
+    "ZoneLocation": "Sandbox_high",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "-11.605", "Y": "30.95", "Z": "48.056" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "1.46", "Y": "3.05", "Z": "1.15" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest12_visit_1",
+    "ZoneName": "bd_directorate_quest12_visit_1",
+    "ZoneLocation": "Sandbox",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "-11.605", "Y": "30.95", "Z": "48.056" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "1.46", "Y": "3.05", "Z": "1.15" }
+  },
+  {
+    "ZoneId": "bd_directorate_quest12_transfer_1",
+    "ZoneName": "bd_directorate_quest12_transfer_1",
+    "ZoneLocation": "Sandbox",
+    "ZoneType": "visit",
+    "FlareType": "",
+    "Position": { "X": "-11.605", "Y": "30.95", "Z": "48.056" },
+    "Rotation": { "X": "0", "Y": "0", "Z": "0", "W": "1" },
+    "Scale": { "X": "1.46", "Y": "3.05", "Z": "1.15" }
+  }
+]

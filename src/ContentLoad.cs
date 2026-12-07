@@ -27,6 +27,7 @@ public class ContentLoad(
     WTTCustomLootspawnService loot,
     WTTCustomQuestService quests,
     WTTCustomHideoutRecipeService recipes,
+    WTTCustomAchievementService achievements,
     ISptLogger<ContentLoad> log) : IOnLoad
 {
     public static readonly MongoId TraderId = new("674b10c0a1b2c3d4e5f60718");
@@ -48,6 +49,7 @@ public class ContentLoad(
         await loot.CreateCustomLootSpawns(assembly);
         await quests.CreateCustomQuests(assembly);
         await recipes.CreateHideoutRecipes(assembly);
+        await achievements.CreateCustomAchievements(assembly);
         RegisterTrader();
         log.Info(DirectorateLog.RedText("[BLACK DIVISION: DIRECTORATE] Operative Janus, registered. PMC, identified. Knowledge base, updated."));
     }

@@ -2,9 +2,9 @@
   <PropertyGroup>
     <TargetFramework>net472</TargetFramework>
     <LangVersion>latest</LangVersion>
-    <AssemblyName>DirectorateMarker</AssemblyName>
+    <AssemblyName>BlackDivision.Directorate</AssemblyName>
     <RootNamespace>BlackDivision.Directorate.Marker</RootNamespace>
-    <Version>0.5.2</Version>
+    <Version>0.14.0</Version>
     <Nullable>disable</Nullable>
     <EftDir Condition="'$(EftDir)' == ''">D:\SPT</EftDir>
     <Managed>$(EftDir)\EscapeFromTarkov_Data\Managed</Managed>

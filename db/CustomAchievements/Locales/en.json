@@ -1,0 +1,8 @@
+{
+  "674b10c0a1b2c3d4e5f60742 name": "Confidant",
+  "674b10c0a1b2c3d4e5f60742 description": "The records from the terminal were returned to Janus. Was it the right choice?",
+  "674b10c0a1b2c3d4e5f60742 successMessage": "He had considered the possibility that you would walk away. You did not. Trusting in him could prove fruitful, or fatal. Only time will tell.",
+  "674b10c0a1b2c3d4e5f60744 name": "Estrangement",
+  "674b10c0a1b2c3d4e5f60744 description": "The records Janus asked for were given to Fence. Was it the right choice?",
+  "674b10c0a1b2c3d4e5f60744 successMessage": "Janus was told the terminal had already been scrubbed. Will he believe you?"
+}

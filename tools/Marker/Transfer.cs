@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
@@ -72,7 +73,7 @@ static class TransferZones
         var json = RequestHandler.GetJson("/bd-directorate/interactions");
         if (string.IsNullOrWhiteSpace(json) || json == "null" || json == "[]")
         {
-            Plugin.Log.LogInfo("No transfer interactions.");
+            Plugin.Log.LogInfo("No transfer interactions. Response: " + json);
             return;
         }
         if (!json.TrimStart().StartsWith("["))
@@ -86,6 +87,7 @@ static class TransferZones
             return;
 
         var map = world.LocationId ?? "";
+        var placed = 0;
         foreach (var entry in entries)
         {
             if (entry == null || string.IsNullOrWhiteSpace(entry.Location))
@@ -93,13 +95,36 @@ static class TransferZones
                 Plugin.Log.LogInfo("Transfer '" + (entry == null ? "" : entry.Id) + "' has no map yet.");
                 continue;
             }
-            if (!string.Equals(entry.Location, map, StringComparison.OrdinalIgnoreCase))
+            if (!SameMap(entry.Location, map))
+            {
+                Plugin.Log.LogInfo("Transfer '" + entry.Id + "' is for " + entry.Location + ". This raid is " + map + ".");
                 continue;
+            }
             if (!string.IsNullOrWhiteSpace(entry.VisitZoneId))
+            {
                 Place(entry, entry.VisitZoneId, false);
+                placed++;
+            }
             if (!string.IsNullOrWhiteSpace(entry.ZoneId))
+            {
                 Place(entry, entry.ZoneId, true);
+                placed++;
+            }
         }
+        Plugin.Log.LogInfo("Placed " + placed + " transfer zone(s) on " + map + ".");
+    }
+
+    static bool SameMap(string configured, string raid)
+    {
+        if (string.Equals(configured, raid, StringComparison.OrdinalIgnoreCase))
+            return true;
+        return GroundZero(configured) && GroundZero(raid);
+    }
+
+    static bool GroundZero(string id)
+    {
+        return string.Equals(id, "Sandbox", StringComparison.OrdinalIgnoreCase)
+            || string.Equals(id, "Sandbox_high", StringComparison.OrdinalIgnoreCase);
     }
 
     static void Place(TransferEntry entry, string zoneId, bool transfer)
@@ -234,7 +259,10 @@ static class ShowTransfer
 
         var input = Find(player, entry.InputItem);
         trigger.Busy = true;
-        owner.ShowObjectivesPanel(entry.Label, entry.Duration);
+        var caption = string.IsNullOrWhiteSpace(entry.Label) ? "Transfer data" : entry.Label;
+        if (caption.IndexOf("{0", StringComparison.Ordinal) < 0)
+            caption += " {0:0}";
+        owner.ShowObjectivesPanel(caption, entry.Duration);
         player.CurrentManagedState.Plant(true, false, entry.Duration, success =>
         {
             owner.CloseObjectivesPanel();
@@ -244,8 +272,14 @@ static class ShowTransfer
                 trigger.Busy = false;
                 return;
             }
-            Finish(player, trigger, input);
+            player.StartCoroutine(FinishNextFrame(player, trigger, input));
         });
+    }
+
+    static IEnumerator FinishNextFrame(Player player, TransferTrigger trigger, Item input)
+    {
+        yield return null;
+        Finish(player, trigger, input);
     }
 
     static async void Finish(Player player, TransferTrigger trigger, Item input)

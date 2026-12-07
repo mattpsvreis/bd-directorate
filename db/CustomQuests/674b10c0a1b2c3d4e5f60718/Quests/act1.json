@@ -1892,27 +1892,13 @@
           "visibilityConditions": []
         },
         {
-          "conditionType": "Salvage",
-          "dynamicLocale": false,
-          "globalQuestCounterId": "",
-          "id": "674b10c0a1b2c3d4e5f60954",
-          "index": 1,
-          "isNecessary": true,
-          "isResetOnConditionFailed": false,
-          "parentId": "",
-          "plantTime": 10,
-          "value": 1,
-          "visibilityConditions": [],
-          "zoneId": "bd_directorate_quest12_transfer_1"
-        },
-        {
           "conditionType": "FindItem",
           "countInRaid": false,
           "dogtagLevel": 0,
           "dynamicLocale": false,
           "globalQuestCounterId": "",
           "id": "674b10c0a1b2c3d4e5f60955",
-          "index": 2,
+          "index": 1,
           "isNecessary": true,
           "isResetOnConditionFailed": false,
           "isEncoded": false,
@@ -1930,7 +1916,7 @@
           "dynamicLocale": false,
           "globalQuestCounterId": "",
           "id": "674b10c0a1b2c3d4e5f60956",
-          "index": 3,
+          "index": 2,
           "isNecessary": true,
           "isResetOnConditionFailed": false,
           "isEncoded": false,
@@ -1970,7 +1956,7 @@
           "isHidden": false,
           "items": [
             {
-              "_id": "674b10c0a1b2c3d4e5f6095d",
+              "_id": "674b10c0a1b2c3d4e5f60709",
               "_tpl": "674b10c0a1b2c3d4e5f60709",
               "upd": {
                 "StackObjectsCount": 1
@@ -1983,7 +1969,18 @@
           "value": 1
         }
       ],
-      "Success": []
+      "Success": [
+        {
+          "availableInGameEditions": [],
+          "gameMode": ["regular", "pve"],
+          "id": "674b10c0a1b2c3d4e5f60966",
+          "index": 0,
+          "isHidden": false,
+          "target": "674b10c0a1b2c3d4e5f60742",
+          "type": "Achievement",
+          "unknown": false
+        }
+      ]
     }
   }
 }

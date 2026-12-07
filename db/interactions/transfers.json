@@ -9,7 +9,7 @@
     "InputItem": "674b10c0a1b2c3d4e5f60709",
     "OutputItem": "674b10c0a1b2c3d4e5f6070a",
     "QuestId": "674b10c0a1b2c3d4e5f60738",
-    "ConditionId": "674b10c0a1b2c3d4e5f60954",
+    "ConditionId": "674b10c0a1b2c3d4e5f60955",
     "ToQuestInventory": true,
     "Position": { "X": -11.605, "Y": 30.95, "Z": 48.056 },
     "Rotation": { "X": 0, "Y": 0, "Z": 0, "W": 1 },

@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace BlackDivision.Directorate.Marker;
 
-[BepInPlugin("com.bd.directorate.marker", "Directorate Marker", "0.5.2")]
+[BepInPlugin("com.dark.bd.directorate", "Directorate Marker", "0.14.0")]
 [BepInDependency("com.wtt.commonlib")]
 public class Plugin : BaseUnityPlugin
 {
@@ -37,7 +37,7 @@ public class Plugin : BaseUnityPlugin
     void Awake()
     {
         Log = Logger;
-        new Harmony("com.bd.directorate.marker").PatchAll(typeof(Plugin).Assembly);
+        new Harmony("com.dark.bd.directorate").PatchAll(typeof(Plugin).Assembly);
         var kinds = new AcceptableValueList<string>("placeitem", "visit", "botzonekill", "flarezone", "loot");
         var maps = new AcceptableValueList<string>(
             "laboratory",

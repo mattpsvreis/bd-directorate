@@ -33,6 +33,17 @@ Janus believes that account. He does not know Fence has the records, and he does
 
 That doubt is delivered in his opening message on the first Estrangement task of Act II. Beyond Obligation has no failure letter. Fence's task has none either. The branch is not announced as a failure.
 
+## Achievements
+
+Each path grants one achievement, as the success reward of the quest that was turned in. The other path's achievement is not granted.
+
+- **Confidant**, from Beyond Obligation.
+- **Estrangement**, from A Question of Trust.
+
+Both stay hidden until the turn-in. Neither completes on its own. A profile that finished the quest before the achievement existed receives it the next time the server loads.
+
+A later act finale is the same shape. One achievement record, one image, one locale, one success reward on the path's quest, and one entry beside the two above.
+
 ## What neither outcome does
 
 Janus stays available. His standing, and anything he has already unlocked, stay in place. Fence's involvement is not revealed to him in either outcome.
